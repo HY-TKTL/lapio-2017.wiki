@@ -4,7 +4,7 @@ Tarkoitus on, että kun olet tehnyt kunkin viikon tehtävät, merkitset tehtyjen
 
 Kurssin suoritus tulee tehtävistä ja kurssin lopuksi tehtävästä henkilökohtaisesta palautteesta. Tehtävistä on tehtävä 70% kurssin suorittamiseksi (arvosanalla 1). Arvosana määräytyy tehtyjen tehtävien mukaan. Arvosanaan 5 vaaditaan 95% tehtävistä. Tarkoitus on, että vaaditun määrän (70%) tehtävistä saa helposti tehtyä, ja arvosanaan 5 joutuu vähän tsemppaamaan. 
 
-Kurssin lopuksi jokaisen tulee lähettää sähköpostitse kurssin vastuuhenkilölle henkilökohtainen palaute kurssista osoitteeseen chra (ät) cs.helsinki.fi. Henkilökohtaisen palautteen teko-ohjeet tulevat myöhemmin.
+Kurssin lopuksi jokaisen tulee TODO
 
 Tehtävien deadlinet:
 
