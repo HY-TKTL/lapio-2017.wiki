@@ -53,6 +53,8 @@ Avaa myös tiedostoselain kotihakemistoosi (vasemman reunan Home Folder -käynni
 
 *Pääte listaa kotihakemistosi tiedostot komennolla ls; samoin tekee graafinen tiedostoselain (Ubuntussa/Gnomessa Nautilus). Tietojenkäsittelytieteessä hyödylliset työkalut ovat usein komentorivillä, ja se onkin Työväline-kurssin kiinnostavinta asiaa!*
 
+**HUOM!** **Älä suorita** laitoksen koneilla mitään komentoa joka alkaa komennolla `sudo`. sudo-komennolla yritetään suorittaa toista komentoa järjestelmänvalvojan oikeuksin. Sinulla ei ole näitä oikeuksia, ja jokaisesta yrityksestä lähtee viesti väärinkäyttöyrityksestä ylläpidolle.
+
 # [mkdir]
 
 Luo kotihakemistoosi työväline-hakemisto, johon voit esim. tallentaa kurssin ohessa syntyviä shell-skriptejä.
@@ -112,18 +114,6 @@ Kirjaudu sisään yliopiston tunnuksilla. Kirjautuminen saattaa kestää useita 
 > `man rdesktop` kertoo mitä parametrit tekevät. `-D -g workarea` antaa huijauskokoruututilan, jossa Ubuntu-palkit jäävät näkyviin, koska virallisesta `-f` kokoruututilasta ei pääse pois. Komennolla `less $(which windows)` voit vakoilla, mitä laitoksen windows-komento tekee.
 
 *Windowsissa etäwindows-ohjelma löytyy nimellä "Remote Desktop Connection". OS X:ään saa Microsoftin tarjoaman etäwindowsin, tai hyväksi havaitun ilmaisen CoRDin.*
-
-# [ubuntu-launcher]
-
-Lisää pääte/Terminal Unity-käynnistimeksi (vasemman reunan pikakuvakkeeksi). [Ohjeet](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html).
-
-Lisää satunnaisiin windows-tarpeisiin kätevä etäwindows käynnistimeksi.
-
-Uusissa Ubuntuissa omien käynnistimien tekeminen on [ihanan (tai siis järjettömän) vaikeaa](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles). Laitoksella toimii  suoraan lopussa kerrottu gnome-desktop-item-edit -komento. Huom. luomasi käynnistin menee työpöydälle, josta se pitää vielä lisätä Unity-käynnistimeksi.
-
-**HUOM!** **Älä suorita** laitoksen koneilla mitään komentoa joka alkaa komennolla `sudo`. sudo-komennolla yritetään suorittaa toista komentoa järjestelmänvalvojan oikeuksin. Sinulla ei ole näitä oikeuksia, ja jokaisesta yrityksestä lähtee viesti väärinkäyttöyrityksestä ylläpidolle.
-
-Mainion skaalautuvan Windows-kuvakkeen käynnistintä varten saat täältä: http://www.cs.helsinki.fi/u/skaipiai/windows.svg
 
 # [gedit]
 
