@@ -155,7 +155,7 @@ Käännä ja suorita luomasi java-tiedosto: `javac Moi.java`, `java Moi`.
 
 # [nano-2]
 
-Konffaa nanoon ohjelmoinnissa hyödyllinen autoindent. Tarpeelliset komennot: `man nanorc`, `nano .nanorc`.
+Konffaa nanoon ohjelmoinnissa hyödyllinen autoindent. Tarpeelliset komennot: `man nanorc`, `nano .nanorc`. Tiedät, että olet onnistunut, kun editori muistaa edellisen rivin sisennyksen painaessasi enteriä.
 
 # [alias]
 
