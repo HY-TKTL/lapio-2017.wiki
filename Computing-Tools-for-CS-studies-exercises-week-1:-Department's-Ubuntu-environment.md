@@ -24,7 +24,7 @@ Activate your user account, [Instructions here](https://helpdesk.it.helsinki.fi/
 
 Then visit [this site](https://www.cs.helsinki.fi/passwd) to gain access to the department's IT services.
 
-While at it, also [register to this course](https://ilmo.cs.helsinki.fi/ilmo/Ilmo) (if you haven't already). Thank you!
+While at it, also [register to this course](https://weboodi.helsinki.fi/hy/opettaptied.jsp?OpetTap=120688690&html=1&Kieli=6) (if you haven't already). Thank you!
 
 # [email]
 
@@ -47,6 +47,8 @@ It shouldn't be visible, although the Downloads folder timestamp has changed. Ch
 Open the file browser into your home directory (top-left "Home Folder" -launcher). Find lolcat.
 
 *Terminal lists your home directory files with command ls, as does the graphical file browser. In computer science, useful tools are often on the command line, and that's what we prefer on this course!*
+
+ATTENTION! Do not run any commands starting with `sudo`. The command `sudo` tries to run an another command with the rights of the system admin. You do not have these rights and each attempt is logged as an attempt of misuse to the system maintenance.
 
 # [mkdir]
 
@@ -99,16 +101,6 @@ Do a remote connection to a remote server installation of Windows ([winserver.cs
 *`man rdesktop` tells you what the parameters do. `-D -g workarea` scam gives the full screen mode with Ubuntu-beams are visible, as the official "f" in full-screen mode can not get off.*
 
 > On Windows there's "Remote Desktop Connection". On OS X you can use Microsoft remote desktop, or nice free Cordin.
-
-# [ubuntu-launcher]
-
-Add Terminal as Unity launcher (the left edge of screen). [Instructions](https://help.ubuntu.com/12.04/ubuntu-help/shell-apps-favorites.html).
-
-Also add the useful Remote Windows as a launcher.
-
-Later Ubuntu releases made adding custom launchers [a wonderful (and therefore irrational) difficult experience](https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles)  (left as Google translated). On cs, the gnome-desktop-item-edit command from the link works as such. NB. created launcher (.desktop file) goes to the desktop, where it still needs to be added as Unity launcher.
-
-Nice scalable Windows icon for the launcher, click here: http://www.cs.helsinki.fi/u/skaipiai/windows.svg
 
 # [gedit]
 
