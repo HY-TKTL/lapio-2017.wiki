@@ -5,7 +5,8 @@
 * [Paja](Paja)
 * Tehtävät
   * [Viikko 1](Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6)
-* [Opiskelijan Digitaidot](http://blogs.helsinki.fi/opiskelijan-digitaidot/2017/06/21/suoritusohjeet/)
+* [Opiskelijan Digitaidot materiaali](http://blogs.helsinki.fi/opiskelijan-digitaidot/2017/06/21/suoritusohjeet/)
+* [Opiskelijan Digitaidot suoritusalue](https://moodle.helsinki.fi/enrol/index.php?id=24855)
 
 # Computing Tools for CS studies
 
