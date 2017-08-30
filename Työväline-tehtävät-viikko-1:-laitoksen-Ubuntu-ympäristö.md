@@ -22,7 +22,7 @@ Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitt
 
 # [ubuntu]
 
-Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole.
+Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole. Jos teet tehtäviä kotona, oletamme että koneellasi on Linux tai Mac.
 
 # [ktunnus]
 
