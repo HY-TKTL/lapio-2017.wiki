@@ -28,7 +28,7 @@ Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole
 
 Aktivoi käyttäjätunnuksesi, jos et ole vielä tehnyt sitä. Tässä [ohjeet](https://helpdesk.it.helsinki.fi/ohjeet/kirjautuminen-ja-yhteydet/kayttajatunnus/kayttajatunnuksen-aktivointi-uusille-opiskelijoille).
 
-Käy tämän jälkeen laitoksen [verkkosivuilla](cs.helsinki.fi/passwd) aktivoimassa laitoksen palvelut käyttöösi.
+Käy tämän jälkeen laitoksen [verkkosivuilla](https://cs.helsinki.fi/passwd) aktivoimassa laitoksen palvelut käyttöösi.
 
 # [email]
 
