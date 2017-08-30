@@ -4,7 +4,7 @@ Tässä kurssin ensimmäisen viikon tehtävät. Ne on parasta tehdä pajassa. Ne
 
 **TÄRKEÄÄ**
 
-Tehtävien suoritus merkitään itse [LapioStats-palveluun](https://lapiostats.heroku.com). Jokaisen opiskelijan tulee luoda itselleen tunnus sivulle käyttäen omaa opiskelijanumeroa. Tämä on tärkeää, sillä kurssin tulokset (arvostelut, yms) merkitään lapiostatsin kautta.
+Tehtävien suoritus merkitään itse [LapioStats-palveluun](https://lapiostats.herokuapp.com). Jokaisen opiskelijan tulee luoda itselleen tunnus sivulle käyttäen omaa opiskelijanumeroa. Tämä on tärkeää, sillä kurssin tulokset (arvostelut, yms) merkitään lapiostatsin kautta.
 
 Ohjelma on [avointa lähdekoodia](https://fi.wikipedia.org/wiki/Avoin_l%C3%A4hdekoodi), ja sitä voi katsella ja parantaa [Githubissa](https://github.com/coolnesss/lapio-stats). Ei tarvitse vielä tietää mitä tämä tarkoittaa.
 
