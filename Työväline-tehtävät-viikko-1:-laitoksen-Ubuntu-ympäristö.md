@@ -32,9 +32,7 @@ Käy tämän jälkeen laitoksen [verkkosivuilla](https://cs.helsinki.fi/passwd) 
 
 # [email]
 
-Asenna (jatkossa konffaa) yliopiston sähköpostisi Thunderbirdiin, tai haluamaasi sähköpostiohjelmaan, mutta webmail ei käy.
-
-[Ohjeita](https://helpdesk.it.helsinki.fi/ohjeet/yhteydenpito-ja-julkaiseminen/sahkoposti/office-365-postin-lukeminen-thunderbird-ohjelmalla)
+Asenna (jatkossa konffaa) yliopiston sähköpostisi Thunderbirdiin, tai haluamaasi sähköpostiohjelmaan, mutta webmail ei käy. Tässä [ohjeita](https://helpdesk.it.helsinki.fi/ohjeet/yhteydenpito-ja-julkaiseminen/sahkoposti/office-365-postin-lukeminen-thunderbird-ohjelmalla) jos tarvitset. 
 
 
 # [terminal] 
@@ -198,7 +196,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 > http://stefaanlippens.net/bashrc_and_others
 
 # [http]
-  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2016-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
+  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2017-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
   Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
   Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
