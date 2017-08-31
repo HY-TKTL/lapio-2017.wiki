@@ -10,4 +10,4 @@ Tehtävien deadlinet:
 
 Viikko 1: 8.9.2017 klo 23:59:59
 
-Jos kohtaat ongelmia joita pajassa ei pystytä ratkomaan, ota yhteyttä kurssin opettajaan sähköpostitse chra (ät) cs.helsinki.fi
+Jos kohtaat ongelmia joita pajassa ei pystytä ratkomaan, voit liittyä kurssin Telegram ryhmään linkistä https://t.me/tktlapio tai ota yhteyttä kurssin opettajaan sähköpostitse chra (ät) cs.helsinki.fi
