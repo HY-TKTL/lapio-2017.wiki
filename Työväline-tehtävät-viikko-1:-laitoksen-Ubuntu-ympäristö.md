@@ -1,5 +1,5 @@
 Terve!
- 
+
 Tässä kurssin ensimmäisen viikon tehtävät. Ne on parasta tehdä pajassa. Ne myös kannattaa tehdä laitoksen koneilla, omalla koneella joutuu toisinaan soveltamaan. Mutta jos omalla koneella on Ubuntu, pitäisi mennä aika kivuttomasti.
 
 **TÄRKEÄÄ**
@@ -20,22 +20,22 @@ ratkaisun!
 
 Tehtävät on numeroinnin sijaan nimetty [näin], jolloin niihin voi yksikäsitteisesti viitata ja etsiä selaimen hakutoiminnolla (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
-# [ubuntu]
+# 1 [ubuntu]
 
 Boottaa kone Ubuntuun, jos se on Windowsissa. Tai laita kone päälle jos ei ole. Jos teet tehtäviä kotona, oletamme että koneellasi on Linux tai Mac.
 
-# [ktunnus]
+# 2 [ktunnus]
 
 Aktivoi käyttäjätunnuksesi, jos et ole vielä tehnyt sitä. Tässä [ohjeet](https://helpdesk.it.helsinki.fi/ohjeet/kirjautuminen-ja-yhteydet/kayttajatunnus/kayttajatunnuksen-aktivointi-uusille-opiskelijoille).
 
 Käy tämän jälkeen laitoksen [verkkosivuilla](https://cs.helsinki.fi/passwd) aktivoimassa laitoksen palvelut käyttöösi.
 
-# [email]
+# 3 [email]
 
-Asenna (jatkossa konffaa) yliopiston sähköpostisi Thunderbirdiin, tai haluamaasi sähköpostiohjelmaan, mutta webmail ei käy. Tässä [ohjeita](https://helpdesk.it.helsinki.fi/ohjeet/yhteydenpito-ja-julkaiseminen/sahkoposti/office-365-postin-lukeminen-thunderbird-ohjelmalla) jos tarvitset. 
+Asenna (jatkossa konffaa) yliopiston sähköpostisi Thunderbirdiin, tai haluamaasi sähköpostiohjelmaan, mutta webmail ei käy. Tässä [ohjeita](https://helpdesk.it.helsinki.fi/ohjeet/yhteydenpito-ja-julkaiseminen/sahkoposti/office-365-postin-lukeminen-thunderbird-ohjelmalla) jos tarvitset.
 
 
-# [terminal] 
+# 4 [terminal]
 
 Avaa pääte (Dash→kirjoita "Terminal") (tai vaihtoehtoisesti paina <kbd>ctrl</kbd> + <kbd>alt</kbd> + <kbd>T</kbd> ).
 
@@ -53,7 +53,7 @@ Avaa myös tiedostoselain kotihakemistoosi (vasemman reunan Home Folder -käynni
 
 **HUOM!** **Älä suorita** laitoksen koneilla mitään komentoa joka alkaa komennolla `sudo`. sudo-komennolla yritetään suorittaa toista komentoa järjestelmänvalvojan oikeuksin. Sinulla ei ole näitä oikeuksia, ja jokaisesta yrityksestä lähtee viesti väärinkäyttöyrityksestä ylläpidolle.
 
-# [mkdir]
+# 5 [mkdir]
 
 Luo kotihakemistoosi työväline-hakemisto, johon voit esim. tallentaa kurssin ohessa syntyviä shell-skriptejä.
 
@@ -75,7 +75,7 @@ Man on manuaalisivujen selain. Se näyttää erikoisia [groff-formatoituja](http
 | <kbd>h</kbd> | ohje |
 | <kbd>q</kbd> | poistu man/less -selaimesta |
 
-# [ssh]
+# 6 [ssh]
 
 Avaa toinen pääte. Ota tekstipohjainen etäyhteys palvelimelle shell: `ssh shell.cs.helsinki.fi`. Anna kysyttäessä laitoksen salasanasi. Jos teet tehtävää kotikoneeltasi, oikea komento on `ssh <käyttäjätunnus>@shell.cs.helsinki.fi` missä tekstin `<käyttäjätunnus>`tilalla on oma yliopiston käyttäjätunnuksesi. Komenna `ls -l`.
 
@@ -85,7 +85,7 @@ Windowsissa käytetään ohjelmaa [Putty](http://www.chiark.greenend.org.uk/~sgt
 
 *Laitoksella on kolme opiskelijoiden yleiskäyttöön tarkoitettua etä-ssh-linux-palvelinta: melkki, melkinpaasi ja melkinkari (.cs.helsinki.fi). Periaatteessa shell.cs.helsinki.fi saisi ohjata näistä vähiten ruuhkaiseen, mutta nykyisellään se ohjaa aina melkinpaasiin.*
 
-# [kotihakemistot]
+# 7 [kotihakemistot]
 
 Käytössäsi on kaksi eri kotihakemistoa.
 
@@ -97,7 +97,7 @@ Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.f
 
 Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan.
 
-# [rdesktop]
+# 8 [rdesktop]
 
 Ota etäyhteys laitoksen Windows-etäpalvelimeen (winserver.cs.helsinki.fi).
 
@@ -113,7 +113,7 @@ Kirjaudu sisään yliopiston tunnuksilla. Kirjautuminen saattaa kestää useita 
 
 *Windowsissa etäwindows-ohjelma löytyy nimellä "Remote Desktop Connection". OS X:ään saa Microsoftin tarjoaman etäwindowsin, tai hyväksi havaitun ilmaisen CoRDin.*
 
-# [gedit]
+# 9 [gedit]
 
 Avaa *gedit*-tekstieditori. Määritä ainakin seuraavat asetukset
 
@@ -129,7 +129,7 @@ Bonus: Mikä on ohpe-kurssin toivoma Java-koodin sarkainleveys (tab width)?
 
 > Muita tekstieditoreja: [Atom](https://atom.io/) ja [Sublime Text](http://www.sublimetext.com/3). Molemmat tukevat Macejä, Linuxia ja Windowsia.
 
-# [nano]
+# 10 [nano]
 
 Mainio tekstipohjainen tekstieditori pieniin muokkauksiin on [nano](http://www.nano-editor.org/). Se löytyy laitoksen tietokoneilta valmiina, ja sen voi käynnistää kirjoittamalla päätteeseen komennon `nano`. Kokeile sitä luomalla tiedosto `Moi.java`, jonka sisältönä on seuraava [hello world](http://www.roesler-ac.de/wolfram/hello.htm) -lokalisointi:
 
@@ -153,11 +153,11 @@ Käännä ja suorita luomasi java-tiedosto: `javac Moi.java`, `java Moi`.
 
 *Ps. Putty-ssh:lla ja nanolla voit ohjelmoida Javaa kotiwindowsista: avaa kaksi Putty-ssh:ta. Toisessa `nano moi.java`, <kbd>ctrl</kbd> + <kbd>o</kbd> tallentaa. Toisessa `javac moi.java && java moi`. Tosin ohpe-kurssilla tämä tehdään paremmin, käyttämällä [NetBeansia](https://netbeans.org/).*
 
-# [nano-2]
+# 11 nano-2]
 
 Konffaa nanoon ohjelmoinnissa hyödyllinen autoindent. Tarpeelliset komennot: `man nanorc`, `nano .nanorc`. Tiedät, että olet onnistunut, kun editori muistaa edellisen rivin sisennyksen painaessasi enteriä.
 
-# [alias]
+# 12 [alias]
 
 Tee seuraavat aliakset (apukomennot). Ks. `help alias` tai internetistä. Esim. Wikipediassa on tästäkin hyvä artikkeli.
 
@@ -174,7 +174,7 @@ Tee seuraavat aliakset (apukomennot). Ks. `help alias` tai internetistä. Esim. 
 
 > Monet käyttävät o-aliasta lähes aina komennon ls sijaan, koska usein kiinnostaa juuri uusimmat tiedostot. Nimi on “o” historiallisista DOS-syistä; voit tietenkin antaa omankin nimen.
 
-# [alias-2]
+# 13 [alias-2]
 
 Tallenna kaikki aliakset ad-kotihakemistoosi tiedostoon .bash_aliases (huomaa piste alussa). Komento `alias` listaa nykyiset aliakset, niin voit kopioida. Tallennetut aliakset toimivat jatkossa kaikissa päätteissä joita käytät. Joudut kuitenkin määrittämään asetukset erikseen laitoksen ssh palvelimille. **Seuraa tehtävän loppupäässä olevia ohjeita jos `alias` ei toimi.**
 
@@ -182,12 +182,12 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 > .bash_aliases on aivan tavallinen tekstitiedosto. Sen tiedostonimen alussa oleva piste tekee tiedostosta piilotetun useissa normaaleissa käyttötilanteissa. Noin yleensä linuxissa kaikki konfiguraatiotiedostot ovat piste-alkuisia, ja moni niistä sijaitsee kotihakemistossasi. Tiedostoselain eikä `ls` eivät oletuksena näytä piste-alkuisia tiedostoja, mutta parametrilla `-a` ls näyttää: `ls -la`. Myös tiedostoselaimen saa näyttämään "piilotiedostot": View > Show hidden files.
 
-**OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa):  
-`. ~/.bash_aliases`.  
+**OBS!** Laitoksen koneilla joudut vielä lisäämään kotihakemistoosi tiedoston .bashrc (huomaa piste) ja sinne seuraavan oletus-ubuntussa valmiiksi olevan rivin (huomaa piste rivin alussa):
+`. ~/.bash_aliases`.
 **Joudut avaamaan uuden terminaalin jotta muutokset tulevat voimaan.**
 
-**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa):  
-`. "$HOME/.bash_aliases"`.  
+**OBS2!** Ja jotta toimii myös ssh-yhteyksillä, pitää kotihakemistoon lisätä .bash_aliases ja lisäksi vielä tiedosto .profile (huomaa piste), ja sinne seuraava rivi (huomaa piste rivin alussa):
+`. "$HOME/.bash_aliases"`.
 **Joudut avata uuden etäyhteyden jotta muutokset tulevat voimaan.**
 
 > Lisää tietoa yllä OBS-sivutusta aiheesta (login- ja non-login-shell).
@@ -195,13 +195,13 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 > http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html
 > http://stefaanlippens.net/bashrc_and_others
 
-# [http]
+# 14 [http]
   Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2017-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
   Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
   Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
 
-# [ssh-irc]
+# 15 [ssh-irc]
 
 IRC on todella hyödyllinen työkalu opinnoissasi, sillä sieltä löytää lähes kaikkiin kursseihin apua. Sinne pääsy tehdään helpoksi näillä ohjeilla.
 
@@ -209,7 +209,7 @@ IRC on todella hyödyllinen työkalu opinnoissasi, sillä sieltä löytää läh
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
 
-# [public_html]
+# 16 [public_html]
 
 Laita testikotisivu internetiin: http://cs.helsinki.fi/u/tunnus (korvaa tunnus omallasi). Ks. [laitoksen ohjeet](http://www.cs.helsinki.fi/tietotekniikka/kotisivu-laitoksen-palvelimella) (mutta älä noudata niitä).
 
@@ -235,13 +235,13 @@ drwx--x--x 52 tunnus tkol    4096 elo   25 21:59 ..
 
 > Kun luot tiedostoja laitoksen koneilla tai ylipäätään Ubuntulla, oikeudet ovat oletuksena `-rw-r--r--`: sinulla on luku- ja kirjoitusoikeus, lisäksi ryhmällä (group) ja muilla (others) on lukuoikeus. Oletusoikeudet voi halutessaan vaihtaa komennolla [umask](http://en.wikipedia.org/wiki/Umask).
 
-# [git]
+# 17 [git]
 
 Git on erittäin hyödyllinen työkalu jota käytetään todella monella laitoksen kurssilla, sekä työelämässä. Lisäksi on olemassa palvelu nimeltä Github, jota myös käytetään hyvin laajasti. Pikakatsaus siihen mitä git ja Github ovat löytyy [täältä](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). Teemme kurkistuksen gitin toimintaan kloonaamalla repositorion. Ylläoleva linkki selventää myös tätä. Kloonaaminen tarkoittaa, että kopioimme jonkin projektin koko sisällön (koodin) omalle koneellemme.
 
 Git löytyy laitoksen koneilta ja kaikista Ubuntu-asennuksista valmiiksi. Kloonaa (komento on `git clone`, `man git-clone` auttaa!) haluamasi repositorio koneellesi ja käy vilkaisemassa sen sisältöä. Esimerkkejä Java-repositorioista on [JUnit](https://github.com/junit-team/junit) ja [Google Guava](https://github.com/google/guava).
 
-# [plan]
+# 18 [plan]
 
 Luo [ad-kotihakemistoosi](#kotihakemistot) `.plan`-tiedosto (huom. piste) haluamallasi tekstieditorilla tai vaikka komennolla echo, jonka tulostuksen ohjaat tiedostoon [uudelleenohjaus-operaattorilla >](http://en.wikipedia.org/wiki/Redirection_(computing)). Laita tiedostoon MAAILMANVALLOITUSSUUNNITELMASI.
 
@@ -249,7 +249,7 @@ Komenna ssh-palvelimella `cat .plan`, tulostaa (näytölle) tiedoston sisällön
 
 Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. Kysy käyttäjätunnusta ja koklaa. Tämä toimii vasta kun edellisessä [public_html](#public_html) -tehtävässä on lisätty kotihakemistoon `a+x` -oikeudet.
 
-# [montako-tehtävää]
+# 19 [montako-tehtävää]
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
 
