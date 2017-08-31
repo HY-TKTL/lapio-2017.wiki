@@ -14,11 +14,11 @@ If you have some feedback or comment regarding the instructors it is very welcom
 
 Instead of numbering, tasks are named [like-this]. This way they can be unambiguously referred to and searched via web browser's search tool (<kbd>ctrl</kbd> + <kbd>f</kbd>).
 
-# [ubuntu]
+# 1 [ubuntu]
 
 Boot the machine into Ubuntu, if it is on Windows. Or turn on the machine if it is not on.
 
-# [username]
+# 2 [username]
 
 Activate your user account, [Instructions here](https://helpdesk.it.helsinki.fi/en/instructions/logging-and-connections/user-account/welcome-user-university-information-system)
 
@@ -26,7 +26,7 @@ Then visit [this site](https://www.cs.helsinki.fi/passwd) to gain access to the 
 
 While at it, also [register to this course](https://weboodi.helsinki.fi/hy/opettaptied.jsp?OpetTap=120688690&html=1&Kieli=6) (if you haven't already). Thank you!
 
-# [email]
+# 3 [email]
 
 Configure your department e-mail into Thunderbird (email client).
 
@@ -34,7 +34,7 @@ Department's email autoconfigures into Thunderbird (also on your home computer) 
 
 See [ instructions](https://helpdesk.it.helsinki.fi/en/instructions/collaboration-and-publication/e-mail/reading-office-365-e-mail-thunderbird). Test by sending yourself e-mail.
 
-# [terminal]
+# 4 [terminal]
 
 Open a Terminal (Dash → type in "Terminal"). Execute command `ls -l`.
 
@@ -50,7 +50,7 @@ Open the file browser into your home directory (top-left "Home Folder" -launcher
 
 ATTENTION! Do not run any commands starting with `sudo`. The command `sudo` tries to run an another command with the rights of the system admin. You do not have these rights and each attempt is logged as an attempt of misuse to the system maintenance.
 
-# [mkdir]
+# 5 [mkdir]
 
 Create a työväline (or pick a name) directory into your home folder. There you can save the shell scripts etc. generated during this course.
 
@@ -72,7 +72,7 @@ Man is a browser for manual pages. It displays odd [groff-formatted](http://en.w
 | h | help |
 | q | to exit man / less-browser |
 
-# [ssh]
+# 6 [ssh]
 
 Open another terminal. Do a text-based remote access to the server shell: `ssh shell.cs.helsinki.fi`. Enter password when asked. If you are doing this from your own computer, the correct command is `ssh <username>@shell.cs.helsinki.fi` where `<username>` is your university username. Run `ls -l`. Should look the same as the ls commands in previous exercises.
 
@@ -80,7 +80,7 @@ On Windows you can use [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty
 
 In the future there will be more ssh tasks. The previous directory listing commands (`ls -l`) list the contents of your home directory. Your home directory is a network drive, and is physically located in the basement at file server fs. Previous ls commands were run from a local paja computer (for example, called dac-40). On this task, it was run remotely on machine shell.cs.helsinki.fi (which is an alias for melkinpaasi.cs.helsinki.fi).
 
-# [home directories]
+# 7 [home directories]
 
 You have two different home directories.
 
@@ -92,7 +92,7 @@ Make a [symbolic link](http://en.wikipedia.org/wiki/Symbolic_link) in your AD ho
 
 Check out the `ln` command manual by typing `man ln` and find out how to create a symbolic link.
 
-# [rdesktop]
+# 8 [rdesktop]
 
 Do a remote connection to a remote server installation of Windows ([winserver.cs.helsinki.fi](http://www.cs.helsinki.fi/en/compfac/windows-remote-use-server)).
 
@@ -102,7 +102,7 @@ Do a remote connection to a remote server installation of Windows ([winserver.cs
 
 > On Windows there's "Remote Desktop Connection". On OS X you can use Microsoft remote desktop, or nice free Cordin.
 
-# [gedit]
+# 9 [gedit]
 
 Open gedit the text editor. Turn on settings: visible line numbers, "highlight current line" and "highlight matching bracket". Also turn on the useful side-panel file browser.
 
@@ -110,7 +110,7 @@ Report current feelings into the työväline directory you created on task [mkdi
 
 > Other text editors: the excellent [Sublime Text](http://www.sublimetext.com/3).
 
-# [nano]
+# 10 [nano]
 
 Ideal as a text-based text editor for small modifications is [nano](http://www.nano-editor.org/). Try it by creating a file Hello.java which consists of the following [hello world](http://www.roesler-ac.de/wolfram/hello.htm) localization:
 
@@ -134,11 +134,11 @@ Compile and run the file that you created in java: `javac Hello.java`, `java Hel
 
 > Btw. Putty-ssh and nano allows you to program Java from home Windows. Open two Putty ssh windows. On first, command `nano Moi.java`, <kbd>ctrl</kbd> + <kbd>o</kbd> to save. The second `javac Moi.java && java Moi`. However, this is of course better with an IDE, such as [NetBeans](https://netbeans.org/).
 
-# [nano-2]
+# 11 [nano-2]
 
 Configure autoindent to nano. Needed commands: `man nanorc`, `nano .nanorc`.
 
-# [alias]
+# 12 [alias]
 
 Make the following aliases (helper commands).See `help alias` or internet. Wikipedia has a [good article about aliases](http://en.wikipedia.org/wiki/Alias_%28command%29).
 
@@ -156,7 +156,7 @@ Make the following aliases (helper commands).See `help alias` or internet. Wikip
 
 *It is typical to use o-alias almost always instead plain ls, because one is often particularly interested in the latest files. The name is "o" for historical DOS reasons; you can, of course, give any name you wish for your aliases.*
 
-# [alias-2]
+# 13 [alias-2]
 
 Save all the aliases into file named .bash_aliases (note the dot at the beginning) in your home directory. The command "alias" list current aliases (so you can copy-paste). When saved, the aliases work in all future terminal sessions, including over ssh!
 
@@ -176,12 +176,12 @@ More info about the OBS notes (login and non-login shell).
 - http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html
 - http://stefaanlippens.net/bashrc_and_others
 
-# [http]
+# 14 [http]
 Let's use the `wget` command and download the [first week of MOOC](http://mooc.cs.helsinki.fi/programming-part1/material-2013/week-1?noredirect=1) to our computer (remember `man wget`!). First open the file with a text editor of your choosing (nano, gedit). What do you notice? Next open it up in the browser with the command `firefox <filename>` (the file is likely called index.html). Now it looks a bit better, but there's still something wrong.
 
 This is because we only downloaded the HTML source code of the website. Web pages also consist of Javascript and CSS, both of which we didn't download. We'll take a more in-depth look at these two in the following week.
 
-# [ssh-irc]
+# 15 [ssh-irc]
 
 IRC is a very useful tool in CS studies, and you can find help there for almost any course. It's extremely useful to set it up.
 
@@ -192,7 +192,7 @@ IRC is a very useful tool in CS studies, and you can find help there for almost 
 
 > Ps. remove the cron-line if you don’t use IRC.
 
-# [public_html]
+# 16 [public_html]
 
 Publish your home page on the Internet: http://cs.helsinki.fi/u/username (replace username with your own.)
 
@@ -220,13 +220,13 @@ drwx--x--x  90 skaipiai tkol     4096 2011-09-07 15:27 ..
 
 On the Department computers, and more generally on Ubuntu, the default permissions for files are `-rw-r--r--`, i.e. you have read/write permission while group and others have only read permission. Default permissions can be altered using the command [umask](http://en.wikipedia.org/wiki/Umask).
 
-# [git]
+# 17 [git]
 
 Git is a very useful tool that is used on many of the department's courses, as well as in working life. In addition there's a service named Github which is also very widely used. A quick summary of what git and Github are can be found [here](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/). We'll take a quick peek at what git is by cloning a repository. The link about clarifies this. In the context of git, cloning is when we copy the source code of an entire project to our own machine.
 
 Git can be found on the department's computers and on all Ubuntu installations. Clone (the command is `git clone`, `man git-clone` helps!) a repository of your liking to your computer and have a look at it's insides. Some examples of Java-repositories are [JUnit](https://github.com/junit-team/junit) and [Google Guava](https://github.com/google/guava)
 
-# [plan]
+# 18 [plan]
 
 Create a .plan (there’s a dot!) file on your AD home directory using one of the Linux-servers. You can use your favorite text editor or redirect the output of the [echo](http://en.wikipedia.org/wiki/Echo_(command)) command on the terminal to create the file. Output is redirected using the [> operator](http://en.wikipedia.org/wiki/Redirection_%28computing%29).
 
@@ -234,7 +234,7 @@ Type `cat .plan` to output the file contents. Use `chmod a+r .plan` to make the 
 
 You can try to get wind of your neighbors plans using the `finger` command, but those are visible only after they’ve done the previous [public_html] exercise, which sets up the file permissions.
 
-# [number-function]
+# 19 [number-function]
 
 Calculate (in automated fashion) how many exercises there are in this HTML document.
 
