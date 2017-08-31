@@ -12,6 +12,6 @@
 
 * [Home](Home)
 * [Instructions](https://github.com/HY-TKTL/lapio-2017/wiki/In-English)
-* [Paja](Paja (In English))
+* [Paja](https://github.com/HY-TKTL/lapio-2017/wiki/Paja-(English))
 * Exercises
   * [Week 1](Computing-Tools-for-CS-studies-exercises-week-1%3A-Department%27s-Ubuntu-environment)
