@@ -4,10 +4,10 @@ Once you've completed the assignments of each week, you should mark the amount o
 
 Completing the course requires you to complete at least 70% of the exercises, yielding a grade of 1. The more points you get the better the grade: to get the grade 5 you need to complete 95% of the exercises. Completing seventy percent of the exercises should be reasonably easy, while doing 95% will require some effort.
 
-After the course everyone should send an email to the course lecturer containing a personal feedback of how things went. The email of the lecturer is chra (at) cs.helsinki.fi. Further instructions of the contents of the feedback email will follow later.
+After the course there will be a mandatory feedback form that you will need to fill. Further instructions will appear later.
 
 Deadlines for the exercises:
 
 Week 1: 8.9.2016 at 23:59:59
 
-If you encounter problems that nobody can solve in the paja, please ask in our Telegram group or  email the course lecturer at chra (at) cs.helsinki.fi
+If you encounter problems that nobody can solve in the paja, please ask in our Telegram group (join at https://t.me/tktlapio) or email the course lecturer at chra (at) cs.helsinki.fi
