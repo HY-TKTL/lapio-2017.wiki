@@ -8,4 +8,4 @@ Löydät kaiken tarpeellisen oikean reunan sivupalkista. Aloita lukemalla [ohjee
 
 Welcome to the course Computing Tools for CS studies.
 
-You'll find everything you need from the side bar on the right. Start by reading [the instructions](In English).
+You'll find everything you need from the side bar on the right. Start by reading [the instructions](https://github.com/HY-TKTL/lapio-2017/wiki/In-English).
