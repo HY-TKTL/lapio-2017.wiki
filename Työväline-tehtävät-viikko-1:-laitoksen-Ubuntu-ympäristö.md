@@ -196,7 +196,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 > http://stefaanlippens.net/bashrc_and_others
 
 # 14 [http]
-  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](http://2017-ohjelmointi.mooc.fi/viikko1/) koneellemme. (Muista `man wget`!)
+  Käytetään `wget` komentoa ja ladataan [MOOCin ensimmäinen viikko](https://2017-ohjelmointi.github.io/part1/) koneellemme. (Muista `man wget`!)
   Avaa ensin tiedosto haluamallasi tekstieditorilla (nano, gedit). Mitä huomaat? Avaa nyt sivu selaimessa komennolla `firefox <tiedoston nimi>`  (Tiedosto on luultavasti nimeltään index.html). Nyt näyttää paremmalta, mutta jotain on vieläkin hassusti.
 
   Tämä johtuu siitä, että latasimme ainoastaan sivun HTML-koodin. Kuitenkin olellinen osa nettisivuja on myös Javascript ja CSS, joita emme saaneet ladattua mukaan. Perehdymme näihin syvällisemmin ensi viikolla.
