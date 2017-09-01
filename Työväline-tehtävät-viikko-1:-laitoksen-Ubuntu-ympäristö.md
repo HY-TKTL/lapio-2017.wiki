@@ -253,7 +253,7 @@ Voit myös urkkia vieressä istuvien maailmanvalloitussuunnitelmia fingerillä. 
 
 Laske automatisoidusti (eli komentoriviltä), montako tehtävää tässä html-dokumentissa on.
 
-Tarvittavat työkalut: `curl -L`, [tämän sivun markdown-koodi](https://raw.githubusercontent.com/wiki/HY-TKTL/lapio2016/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6.md), [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
+Tarvittavat työkalut: `curl -L`, [tämän sivun markdown-koodi](https://raw.githubusercontent.com/wiki/HY-TKTL/lapio-2017/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-1%3A-laitoksen-Ubuntu-ymp%C3%A4rist%C3%B6.md), [grep](http://en.wikipedia.org/wiki/Grep), [putki |](http://en.wikipedia.org/wiki/Unix_pipe) ja [wc](http://en.wikipedia.org/wiki/Wc_(Unix)).
 
 Vinkki: kaikki rivin alussa olevat [...] -tekstipätkät merkkaavat yhtä tehtävää.
 
