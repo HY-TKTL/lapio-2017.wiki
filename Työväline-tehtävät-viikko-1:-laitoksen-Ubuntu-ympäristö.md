@@ -153,7 +153,7 @@ Käännä ja suorita luomasi java-tiedosto: `javac Moi.java`, `java Moi`.
 
 *Ps. Putty-ssh:lla ja nanolla voit ohjelmoida Javaa kotiwindowsista: avaa kaksi Putty-ssh:ta. Toisessa `nano moi.java`, <kbd>ctrl</kbd> + <kbd>o</kbd> tallentaa. Toisessa `javac moi.java && java moi`. Tosin ohpe-kurssilla tämä tehdään paremmin, käyttämällä [NetBeansia](https://netbeans.org/).*
 
-# 11 nano-2]
+# 11 [nano-2]
 
 Konffaa nanoon ohjelmoinnissa hyödyllinen autoindent. Tarpeelliset komennot: `man nanorc`, `nano .nanorc`. Tiedät, että olet onnistunut, kun editori muistaa edellisen rivin sisennyksen painaessasi enteriä.
 
