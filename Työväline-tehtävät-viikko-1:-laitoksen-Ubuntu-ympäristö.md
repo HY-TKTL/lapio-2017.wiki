@@ -205,7 +205,7 @@ Testaa: avaa uusi pääte, komenna `o` (myös värit pitäisi näkyä), `manh na
 
 IRC on todella hyödyllinen työkalu opinnoissasi, sillä sieltä löytää lähes kaikkiin kursseihin apua. Sinne pääsy tehdään helpoksi näillä ohjeilla.
 
-1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2016 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
+1. Noudata [fuksiwikin ohjeita](http://fuksiwiki.tko-aly.fi/IRC-ohjeet) irkin päälle laittamiseksi ja käy ainakin kääntymässä kanavalla #lapio2017 IRCnetissä. Kanavalla ei tarvitse sanoa mitään.
 
 2. Tee `.bash_aliases` -tiedostoon alias irc, joka ottaa laitokselle (melkki.cs.helsinki.fi) ssh-yhteyden ja ajaa suoraan komennon `screen -dr`. ssh-komento vaatii parametrin `-t`, jotta se suostuu avaamaan screenin "pseudo-tty":lle (ks. man ssh).
 
