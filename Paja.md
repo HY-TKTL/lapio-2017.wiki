@@ -4,6 +4,10 @@ Pajassa voi olla ruuhkaa.
 
 HUOM: pajan päivystysajat vaihtelevat viikottain.
 
-Ensimmäisen viikon pajapäivystysajat päivitetään tänne myöhemmin.
+Ensimmäisen viikon pajapäivystysajat ovat tässä:
+
+|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|:--------|:------|:----------|:------|:--------|
+| 14-16 | 12-16 | 14-16 | 12-16 | 12-16 |
 
 Paja on ensisijaisesti luokassa BK107, ellei siellä ole jotain muuta opetusta. Jos on, niin paja siirtyy luokkaan B221.
