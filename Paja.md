@@ -6,7 +6,7 @@ HUOM: pajan päivystysajat vaihtelevat viikottain.
 
 Ensimmäisen viikon pajapäivystysajat ovat tässä:
 
-|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|
+|Maanantai 4.9 |Tiistai 5.9 |Keskiviikko 6.9 |Torstai 7.9 |Perjantai 8.9|
 |:--------|:------|:----------|:------|:--------|
 | 14-16 | 12-16 | 14-16 | 12-16 | 12-16 |
 
