@@ -97,6 +97,8 @@ Luo Helsingin yliopiston (AD) kotihakemistoon [symbolinen linkki](http://linux.f
 
 Tutustu ln-komennon ohjeeseen komentamalla `man ln` ja selvitä kuinka symbolinen linkki luodaan.
 
+**OBS!** Jos tekemäsi kansio näkyy punaisena eikä toimi, tutustu uudelleen tehtävään 2!
+
 # 8 [rdesktop]
 
 Ota etäyhteys laitoksen Windows-etäpalvelimeen (winserver.cs.helsinki.fi).
