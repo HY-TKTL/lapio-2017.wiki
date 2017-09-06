@@ -36,7 +36,7 @@ HTML-tehtävät rakentuvat enimmäkseen edellisten (HTML-tehtävien) päälle, j
 
 Voit testata sivuja haluamallasi selaimella. Suosittelemme Chrome/Chromiumia tai Firefoxia.
 
-# [html-eka]
+# 1 [html-eka]
 
 Kopioi seuraava sivujesi rungoksi. Talleta **CS**-kotihakemistosi public_html -hakemistoon nimellä eka.html. Käytä haluamaasi tekstieditoria, laitokselta löytyy esim [KWrite](https://en.wikipedia.org/wiki/KWrite).
 
@@ -57,7 +57,7 @@ Kopioi seuraava sivujesi rungoksi. Talleta **CS**-kotihakemistosi public_html -h
 
 > Voit myöhemmin vaihtaa pääsivun tiedoston nimeksi index.html, jolloin se näkyy alla annetulla osoitteella suoraan internetiin hakemistolistauksen sijaan, mutta tässä vaiheessa on toivottavaa että internet-selaimella näkee public_html -hakemistosi hakemistolistauksen.
 
-# [html-chmod]
+# 2 [html-chmod]
 
 **HUOM! Tee tehtävät CS-kotihakemistoon!**
 
@@ -77,11 +77,11 @@ Siirry päätteessä public_html -hakemistoon ja komenna vanha tuttu `ls -la` ta
 
 Siirry selaimella osoitteeseen http://cs.helsinki.fi/u/tunnus (korvaa tunnus). Pitäisi näkyä hakemistolistaus, jossa eka.html.
 
-# [html-h1]
+# 3 [html-h1]
 
 Lisää eka.html:ään h1-otsikko, toinen tekstikappale ja tekstikappaleet p-elementtien sisään.
 
-# [html-indent]
+# 4 [html-indent]
 
 Sisennä HTML-koodi. Tietojenkäsittelijän pitää aina sisentää, ihan kaikki! Eli näin:
 
@@ -100,13 +100,13 @@ Sisennä HTML-koodi. Tietojenkäsittelijän pitää aina sisentää, ihan kaikki
     …
 ```
 
-# [html-doctype]
+# 5 [html-doctype]
 
 Lisää eka.html:ään [DOCTYPE](http://en.wikipedia.org/wiki/Document_type_declaration), joka kertoo sivun olevan HTML5-standardia.
 
 Validoi: http://html5.validator.nu. Korjaa virheet! Ääkkösten aiheuttaman virhe korjataan seuraavassa tehtävässä.
 
-# [ääkköset]
+# 6 [ääkköset]
 Tee tämä tehtävä vaikka ääkköset toimisivatkin suoraan.
 
 Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
@@ -139,17 +139,17 @@ Laita ääkköset toimimaan ja niin että itse tiedät mistä on kyse.
       2. [meta charset](http://diveintohtml5.info/semantics.html#encoding), joka täytyy laittaa jokaiseen html-dokumenttiin erikseen
       3. (oikeasti on myös [lisää vaihtoehtoja](http://en.wikipedia.org/wiki/Character_encodings_in_HTML))
 
-# [html-list]
+# 7 [html-list]
 
 Lisää eka.html:ään HTML-lista, jossa kerrot miksi opiskelet tietojenkäsittelytiedettä. Lisää listaa ennen h2-otsikko "Miksi opiskelen tietojenkäsittelytiedettä?" tms.
 
-# [html-img]
+# 8 [html-img]
 
 Lisää sivulle kuva pörhyliäisestä kissasta. Muista antaa kuvalle pakollinen alt-attribuutti. Jos ei ole omaa kuvaa, käytä [Flickriä](https://www.flickr.com) tai vaikka Googlen kuvahakua.  [SVG](http://en.wikipedia.org/wiki/Scalable_Vector_Graphics)-muotoisen kuva on kiva lisä.
 
 Mutta! Molemmista löytyy haku (advanced search) [Creative Commons](http://creativecommons.org/) -lisensoiduille kuville. **Käytä sivullasi vain kuvia, joiden lisenssi sallii (epäkaupallisen) uudelleenkäytön!** Usein tällöin vaaditaan attribuutio, eli kuvan alkuperäisen lähteen/tekijän ilmoittaminen. Tällaiseksi riittää linkki sivulle, josta kuva alunperin on peräisin. Yliopistolla sinun odotetaan osaavan tällaiset asiat!
 
-# [css]
+# 9 [css]
 
 Lisää eka.html:n head-elementin sisään seuraava style-elementti (oikein sisennettynä):
 
@@ -170,7 +170,7 @@ h1 {
 </style>
 ```
 
-# [css-p]
+# 10 [css-p]
 
 Lisää sivun ensimmäiseen p-elementtiin class-attribuutti:
 
@@ -178,7 +178,7 @@ Lisää sivun ensimmäiseen p-elementtiin class-attribuutti:
 
 Sekä vastaava CSS-valitsin. Löytyy HTML dogin "CSS Intermediate" -osiosta! **Aseta ingressi kursivoiduksi.** Voit toki muutenkin muutella tyylejä kuten haluat.
 
-# [html-section]
+# 11 [html-section]
 
 Nyt seuraa HTML5:n isoimpia uutuuksia. Rakennetta (dokumenttitasoja) ei enää tehdä pelkästään h1…h6 -elementeillä, vaan uusilla rakenne-elementeillä. Ks. [Mozilla-devin mainio artikkeli](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document).
 
@@ -206,7 +206,7 @@ Katso myös [HTML5 outlinerilla](http://gsnedders.html5.org/outliner/), että ot
 
 > Ps. mahdollisesti article-elementti on tilanteeseen sopivampi kuin section.
 
-# [html-section-h1]
+# 12 [html-section-h1]
 
 Nyt kun jaoit dokumentin osioihin sisäkkäisin section-elementein, tehdään automaattista dokumenttien generointia tukeva muutos: vaihda kaikki otsikot h1-elementeiksi.
 
@@ -214,25 +214,25 @@ Section-elementtien pitäisi pitää huoli siitä, että otsikkorakenne/hierarki
 
 Mutta! Nyt aiempi CSS-tyyli h1-otsikoille meni rikki, koska kaikki otsikot ovat h1. Korjaa CSS-tyylit niin, että ainoastaan ensimmäinen (uloin) h1-otsikko saa alareunaviivan.
 
-# [html-footer]
+# 13 [html-footer]
 
 Lisää sivun loppuun (section-elementtien ulkopuolelle) footer-elementti (alatunniste), jonka sisällöksi "🤓 MINUN työväline-sivu 2017 🤓" tms. Ks. [footer- ja muiden elementtien merkitys](http://diveintohtml5.info/semantics.html#new-elements).
 
-# [html-time]
+# 14 [html-time]
 
 Lisää footer-elementtiin "viimeksi muokattu" [time-elementti](http://diveintohtml5.info/semantics.html#time-element) ja siihen sekä päiväys että kellonaika.
 
-# [inspector]
+# 15 [inspector]
 
 Avaa Chromen/Chromiumin/Firefoxin web inspector. Chrome: Jakoavain→Tools→Developer Tools. Tai <kbd>ctrl</kbd> + <kbd>shift</kbd> + <kbd>i</kbd>, tai <kbd>F12</kbd>. Inspectorin saa molemmissa (kaikissa) selaimissa näkyviin myös oikea-klikkaamalla mitä tahansa sivun osaa ja "Inspect Element".
 
 Valitse inspektorista h1-elementti ja vaihda sen css-ominaisuuksista alareuna (border-bottom) pois päältä. Reunaviivan pitäisi kadota selaimessa näkyvästä dokumentista välittömästi!
 
-# [html-toka]
+# 16 [html-toka]
 
 Tee uusi (tyhjä) HTML-tiedosto: toka.html. Kopioi nykyinen eka.html pohjaksi. Poista vanha sisältö (kaikki body-elementin sisällä oleva). Lisää tilalle vaikkapa: "Tällä sivulla listaan ja kuvailen kissani/ponikokoelmani/islanninhevoseni/pokemon-korttini/jättimäiset robottini/tähtien sota -figuurini kuvineen." **Validoi**.
 
-# [css-link]
+# 17 [css-link]
 
 Huomasit, että samat CSS-tyylit ovat nyt molemmissa HTML-tiedostoissa? Ei oo kivaa, tietojenkäsittelijä ei ylläpidä duplikaatteja.
 
@@ -240,7 +240,7 @@ Tee uusi tiedosto: tyylit.css. Poista style-elementti (alkutagista <style> loppu
 
 `<link rel="stylesheet" type="text/css" href="tyylit.css" />`
 
-# [html-stuff]
+# 18 [html-stuff]
 
 Lisää toka.html:ään rutosti tekstiä. Otsikko, tekstikappaleita, listoja, copy-pastea, päivän fiiliksiä. Sekä **kaksi kuvaa**. Toinen sivun (tekstin) alkuun, toinen puoleenväliin. Näyttää pseudo-html:nä noin tältä:
 
@@ -254,7 +254,7 @@ Lisää toka.html:ään rutosti tekstiä. Otsikko, tekstikappaleita, listoja, co
 
 Ps. validoi!
 
-# [css-float]
+# 19 [css-float]
 
 Laita kuvat kellumaan! Lisää img-elementteihin CSS-luokkia seuraavasti. Ensimmäiseen kuvaan `<img class="vasen" … />` ja toiseen kuvaan `<img class="oikea" … />`.
 
@@ -262,7 +262,7 @@ Lisää vastaavat CSS-valitsimet tyylit.css:ään. Sitten kuvat kellumaan ([floa
 
 Kelluta vasen-luokkaiset vasemmalle ja oikea-luokkaiset oikealle. Jos menee oikein, teksti rullaa kuvien välissä ja jatkuu automaattisesti kuvan alle. Jos rullaa liian lähellä kuvaa, laita enemmän marginaalia. Kuvalle vai tekstille?
 
-# [html-a]
+# 20 [html-a]
 
 Linkitä eka.html→toka.html, eli lisää eka.html:ään [a-elementti](http://htmldog.com/guides/html/beginner/links/), joka vie toka.html:ään. Käytä suhteellisia URL-osoitteita (eli pelkkiä tiedostonimiä, kun tiedostot ovat samassa hakemistossa).
 
@@ -270,17 +270,17 @@ Lisää samalla (toinen) linkki lempparisivustollesi, vaikka galtsuprofiiliisi, 
 
 > voit myös antaa tiedostoille merkitykselliset nimet eka/toka sijaan.
 
-# [html-kuvat]
+# 21 [html-kuvat]
 
 Kopioi/siirrä eka.html:n viittaama kuva (internetistä) paikalliseen public_html -hakemistoosi, alihakemistoon nimeltä kuvat. Vaihda html-koodin kuva viittaamaan paikalliseen kopioon. Tarkista että toimii. Helpoin tapa ladata kamaa internetistä kun tiedät URLin, on päätteessä wget tai curl.
 
-# [html-table]
+# 22 [html-table]
 
 Lisää vielä toka.html:ään taulukko (table), jossa luettelet listaamiesi kissojen/robottien/eläinten/figuurien ominaisuudet: pituus, paino, väri, erikoisase, millaista ääntä pitää, odotettu elinikä, vaarallinen kyllä/ei, elinympäristö (aavikko, metsä, suo, kaupunki), karvaisuusaste jne.
 
 Taulukot ovat hyödyllisiä taulukoitavalle datalle. Ne eivät ole hyödyllisiä ulkoasun asemointiin. Taulukkodatan tunnistaa siitä, että kullekin sarakkeelle (ja riville) keksii otsakkeen. Tässä otsakkeet ovat yllä luetellut roboeläin-ominaisuudet. Laita otsakkeet th-elementteihin.
 
-# [html-nav]
+# 23 [html-nav]
 
 Lisää eka.html:n alkuun (body-elementin ensimmäiseksi sisällöksi) nav-elementti ("navigaatiopalkki"), ja sen sisällöksi linkit (a-elementit) sivuston muille sivuille (eka.html, toka.html). Eli näin:
 
@@ -297,7 +297,7 @@ Lisää navigaatipalkki myös toka.html -sivulle. Voit halutessa helpottaa työt
 
 Ps. jos tarkistat tämän tehtävän jälkeen [HTML5 outlinerilla](http://gsnedders.html5.org/outliner/) otsikkorakenteen, on ilmestynyt mystinen untitled section. Mistä on kyse?
 
-# [css-nav]
+# 24 [css-nav]
 
 Lopuksi viimeistelemme tekemäsi navigaatiolinkit. Peruskäyttöliittymäopit sanoo, että valitun (nykyisen) sivun navigaatiolinkin tulee olla korostettu, jotta sivuston vierailija tietää missä on.
 
@@ -319,7 +319,7 @@ Teemme ovelan [CSS-tempun](http://www.mstudiostalk.com/2008/03/11/pure-css-to-di
 
 Nyt uuden sivun lisäys (kolmas.html, …) on helpohkoa, mutta sivun lisäämisen nav.html:ään lisäksi vaatii yllä tehdyt kolme erillistä muokkausta sekä jokaisen sivun navigaatiopalkin päivittämistä.
 
-# [javascript-nav]
+# 25 [javascript-nav]
 
 Käyttöliittymäopit sanovat myös, että valittu navigaatiolinkki ei saa olla linkki. Tämä ei ole yhtä vakavaa kuin valitun korostus, joten teemme linkin poiston läpällä JavaScriptillä. Tällöin se ei toimi esim. vanhoissa mobiiliselaimessa, joissa JavaScriptiä ei ole.
 
@@ -347,7 +347,7 @@ Testaa että toimii. Tarkista myös Chromen web inspectorin/Firefoxin Firebugin 
 
 *Oikeasti sivustoja (ainakin isompia) tehdään template-pohjaisilla sisällönhallintajärjestelmillä (CMS), kuten [Wordpress](http://en.wikipedia.org/wiki/WordPress). Tällöin valittujen linkkien korostuksesta ja muista tärkeistä mutta pienistä asioista ei tarvitse itse huolehtia. Yliopisto tarjoaa kaikille (myös opiskelijoille) Wordpress-pohjaisen blogijärjestelmän: http://blogs.helsinki.fi.*
 
-# [html-video]
+# 26 [html-video]
 
 Lisää sivustoosi [HTML5 video-elementti](http://en.wikipedia.org/wiki/HTML5_video). Linkistä löytyy suora esimerkki. Laita video-elementtiin kontrollit, jotta voit play/pause/fullscreen.
 
@@ -415,7 +415,7 @@ Tehtävät loppui. Ennen kuin merkkaat tehtävät:
 
 **Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.**
 
-# [http-ssi]
+# 27 [http-ssi]
 
 Seuraavaksi haluamme navigointilinkit myös toka.html:ään, mutta! Ei oo mitään järkeä ylläpitää samaa sisältöä usealla sivulla. Kun lisäät uuden sivun sivustoon (kolmas.html), joudut päivittämään kaikki vanhat sivut. Sivun lisäyksen kuuluu olla [O(1), ei O(n)](http://rob-bell.net/2009/06/a-beginners-guide-to-big-o-notation/).
 
@@ -442,7 +442,7 @@ Lisää include-komento ja x-oikeudet myös toka.html:lle sekä mahdollisille mu
 
 *`<!-- normaalisti tämä on HTML-kommentti, jota selain ei renderöi näkyviin -->`, mutta www-palvelin tulkitsee #-alkuiset kommentit SSI-komennoiksi, jos html-tiedostolla on suoritusoikeus (u+x). Tästä seuraa, että SSI-komennot toimivat vain www-palvelimen kautta; jos avaat html-tiedoston suoraan selaimeen (tiedostojärjestelmästä), SSI ei toimi.*
 
-# [http-telnet]
+# 28 [http-telnet]
 
 Hupitehtävä: lataa eka.html laitoksen internetistä telnet-ohjelmalla.
 
