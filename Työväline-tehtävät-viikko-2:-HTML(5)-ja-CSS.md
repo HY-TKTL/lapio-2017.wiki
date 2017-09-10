@@ -413,7 +413,9 @@ Tehtävät loppui. Ennen kuin merkkaat tehtävät:
 
 # Korvaavat tehtävät
 
-**Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi tehtävää tältä viikolta.**
+**Seuraavilla tehtävillä voit korvata jonkin toisen tämän viikon tehtävän, tehtäviä ei lasketa kurssin viikottaiseen  maksimipistemäärään. Tekemällä molemmat tehtävät voit siis korvata kaksi muuta tehtävää.**
+
+** LapioStatsissa maksimi näkyy 28na, joten voit tehdä kaikki tehtävät, ja siten korvata myös muilta viikoilta tehtäviä. **
 
 # 27 [http-ssi]
 
