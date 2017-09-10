@@ -10,4 +10,10 @@ Ensimmäisen viikon pajapäivystysajat ovat tässä:
 |:--------|:------|:----------|:------|:--------|
 | 14-16 | 12-16 | 14-16 | 12-16 | 12-16 |
 
+Toisen viikon paja-ajat ovat tässä:
+
+|Maanantai 11.9 |Tiistai 12.9 |Keskiviikko 13.9 |Torstai 14.9 |Perjantai 15.9|
+|:--------|:------|:----------|:------|:--------|
+| 14-16 | 14-16 | 12-14 | 12-14 | 12-18 |
+
 Paja on ensisijaisesti luokassa BK107, ellei siellä ole jotain muuta opetusta. Jos on, niin paja siirtyy luokkaan B221.
