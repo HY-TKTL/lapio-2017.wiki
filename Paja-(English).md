@@ -5,3 +5,9 @@ The paja hours for the first week are here:
 |Monday 4.9 |Tuesday 5.9 |Wednesday 6.9 |Thursday 7.9 |Friday 8.9|
 |:--------|:------|:----------|:------|:--------|
 | 14-16 | 12-16 | 14-16 | 12-16 | 12-16 |
+
+The paja hours for the second week are here:
+
+|Monday 11.9 |Tuesday 12.9 |Wednesday 13.9 |Thursday 14.9 |Friday 15.9|
+|:--------|:------|:----------|:------|:--------|
+| 14-16 | 14-16 | 12-14 | 12-14 | 12-18 |
