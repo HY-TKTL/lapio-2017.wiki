@@ -22,7 +22,7 @@ Ohjeita löytyy myös [fuksiwikistä](http://fuksiwiki.tko-aly.fi/Langattomat_ve
 
 Tehtävässä [ssh] otettiin yhteys laitoksen etäpalvelimelle shell.cs.helsinki.fi.
 
-Ota ssh-yhteys laitoksen koneelle users.cs.helsinki.fi.
+Ota ssh-yhteys laitoksen koneelle users2017.cs.helsinki.fi.
 
 Komenna `ls -l`. Lue myös kirjautumisviestissä linkitetty ohjetiedosto.
 
@@ -289,7 +289,7 @@ Tallenna scripts-hakemistoon, anna suoritusoikeus ja testaa esimerkiksi komennol
 
 # 17 [cron]
 
-**Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users.cs.helsinki.fi` palvelimella.**
+**Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users2017.cs.helsinki.fi` palvelimella.**
 
 Tässä tehtävässä tehdään oma cron. Cron-tauluun voidaan laittaa ohjelmia ajautumaan säännöllisesti! Lue ensin tehtävänanto ja huomautukset ennen kuin lähdet tekemään.
 
@@ -299,11 +299,11 @@ Lokitiedosto: Tee cronia varten skripti, joka lisää [aikaleiman](http://www.cy
 
 Suosittelemme tekemään näin: luo oma crontab-tiedosto, esim. "~/kron.tab". Lisää sinne rivi, joka suorittaa toimivaksi testatun Lokitiedosto -komennon kerran 30 minuutissa. Ota se käyttöön komennolla `crontab ~/kron.tab`. Jos ei tulostu mitään, meni läpi! Ks. [cron-tiedoston](http://en.wikipedia.org/wiki/Cron) käyttöhjeet internetistä. Nykyisen cron-taulun näkee komennolla `crontab -l`.
 
-> **HUOM.** Cron-taulut ovat konekohtaisia. Jos teet tehtävää omalla koneella, kaikki on hyvin. Mutta laitoksen koneella huomio, että cron-taulu asennetaan sille koneelle jolle olet kirjautunut (esim. dhp-56). Jos vaihdat konetta, cron-taulu on taas tyhjä ja lisäksi aiempi cron-taulu jää päälle edelliselle koneelle. Kannattaa operoida cronia koneella users.cs.helsinki.fi.
+> **HUOM.** Cron-taulut ovat konekohtaisia. Jos teet tehtävää omalla koneella, kaikki on hyvin. Mutta laitoksen koneella huomio, että cron-taulu asennetaan sille koneelle jolle olet kirjautunut (esim. dhp-56). Jos vaihdat konetta, cron-taulu on taas tyhjä ja lisäksi aiempi cron-taulu jää päälle edelliselle koneelle. Kannattaa operoida cronia koneella users2017.cs.helsinki.fi.
 
 # 18 [cron-delete]
 
-**Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users.cs.helsinki.fi` palvelimella.**
+**Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users2017.cs.helsinki.fi` palvelimella.**
 
 Poista käytöstä höpsö kerran 30 minuutissa tiedostoon kirjoittava cronisi. Jos haluat tehdä omaan käyttöön croneja, voit tehdä ne myöhemmin.
 
