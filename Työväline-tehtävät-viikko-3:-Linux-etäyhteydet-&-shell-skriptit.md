@@ -6,7 +6,7 @@ Etäyhteystehtävät kannattaa tehdä omalta koneelta jos mahdollista. Ne voi te
 
 Muista, apunasi on aina `man <ohjelma>`-komento!
 
-# [hupnet-eduroam]
+# 1 [hupnet-eduroam]
 
 Kannettavan tietokoneen saa laitoksella ja muualla yliopiston tiloissa langattomaan internet-verkkoon (wlan). Helppo vaihtoehto on vanha HUPnet, mutta suositeltava jo salasanan jatkuvan kyselyn välttämiseksi on uudempi Eduroam.
 
@@ -18,7 +18,7 @@ Seuraa ohjeita ja conffaa Eduroam jollekin laitteellesi
 
 Ohjeita löytyy myös [fuksiwikistä](http://fuksiwiki.tko-aly.fi/Langattomat_verkot).
 
-# [ssh-users]
+# 2 [ssh-users]
 
 Tehtävässä [ssh] otettiin yhteys laitoksen etäpalvelimelle shell.cs.helsinki.fi.
 
@@ -30,7 +30,7 @@ Yllättäen users-koneen kotihakemisto ei ole sama kuin kaikilla muilla laitokse
 
 Ps. on myös [UKKO-klusteri](http://www.cs.helsinki.fi/tietotekniikka/laskentaklusteri-ukko).
 
-# [scp]
+# 3 [scp]
 
 Siirrä (siis kopioi) tiedosto (tai hakemisto) komentorivitse paikalliselta koneelta palvelimelle. Tämä tehdään komennolla scp, tai Windowsissa Puttyn mukana tuleva pscp.exe.
 
@@ -40,7 +40,7 @@ Komento: `scp lähdetiedosto tunnus@shell.cs.helsinki.fi:kohdehakemisto` (muista
 
 Kohdehakemiston voi jättää tyhjäksi, mutta kaksoispiste tarvitaan (se merkkaa scp:lle, että kyseessä on etäpalvelin, ei paikallisen koneen hakemisto). Ks. myös `man scp`, mitä hyödylliset -p ja -r optiot tekevät.
 
-# [scp-2]
+# 4 [scp-2]
 
 Kopioi jokin tiedosto palvelimelta. Kaksi esimerkkiä:
 
@@ -50,7 +50,7 @@ Kopioi jokin tiedosto palvelimelta. Kaksi esimerkkiä:
 
 Nyt sekä lähde että kohde on annettava. Nykyiseen hakemistoon voit kopioida antamalla kohdehakemistoksi . (piste).
 
-# [scp-graafinen]
+# 5 [scp-graafinen]
 
 Oikeasti on usein helpompaa käyttää graafista scp-käyttöliittymää:
 
@@ -66,7 +66,7 @@ Asenna jokin näistä (riippuen käyttöjärjestelmästäsi) ja ota yhteys laito
 > - Tiedostoselaimessa (esim. se kansion kuva vasemmalla navigaatiossa laitoksen koneella) valitse File -> Connect to server
 > - Suorita tehtävä Windowsilla, esim. etäwindowsilla.
 
-# [ssh-verkkolevy]
+# 6 [ssh-verkkolevy]
 
 Graafista scp:tä vieläkin kätevämpi on ssh-verkkolevy: laitoksen kotihakemistosi näkyy koneella kuin se olisi ulkoinen (hidas) kovalevy!
 
@@ -78,7 +78,7 @@ Graafista scp:tä vieläkin kätevämpi on ssh-verkkolevy: laitoksen kotihakemis
     - avaa tiedostoselain (Home Folder); File > Connect to Server.
         - Server: "shell.cs.helsinki.fi"
         - Type: "SSH"
-        - Folder: "/cs/fs/home/tunnus" (korvaa tunnus omallasi)
+        - Folder: "/cs/home/tunnus/public_html" (korvaa tunnus omallasi)
 
 Verkkolevy pamahtaa ruudulle ja lisäksi löytyy tiedostoselaimen vasemmasta reunasta "Network" alta.
 
@@ -88,7 +88,7 @@ macOS: [MacFusion](http://macfusionapp.org/) tai [ExpanDrive](http://www.expandr
 
 Windows: [Dokan](http://dokan-dev.net/) (ei testattu) tai [ExpanDrive](http://www.expandrive.com/).
 
-# [ssh-avaimet]
+# 7 [ssh-avaimet]
 
 Nyt kun olet käyttänyt ssh:ta ja kavereita, alkaa jo ärsyttää laitoksen salasanan syöttäminen jatkuvasti. Niin ärsyttää muitakin, ja ratkaisu on julkinen+salainen avainpari.
 
@@ -102,13 +102,13 @@ Testaa: `ssh tunnus@shell.cs.helsinki.fi`.
 
 > Kun annat passphrasen, voi tuntua vähän tyhmältä: nyt sen sijaan, että ssh-palvelin kysyy sinulta laitoksen salasanaa, ssh kysyykin ssh-avaimen passphrasea, jonka kaiken lisäksi tulisi olla eri kuin laitoksen salasana. Mutta: ongelman ratkaisee ssh-agent, joka pitää passphrasen muistissaan niin kauan, kunnes käynnistät koneen uudestaan. Oppaista löytyy (komento [ssh-add](http://linux.die.net/man/1/ssh-add) lisää ssh-avaimen muistiin). Tämä on suositeltava menettely. Bonuksena macOS:ssä [keychain hoitaa kaiken](https://help.github.com/articles/working-with-ssh-key-passphrases) automaattisesti.
 
-# [ssh-config]
+# 8 [ssh-config]
 
 Elämä helpottuu edelleen: lisää shell.cs.helsinki.fi ssh:n config-tiedostoon. Ohjeet [internetissä](http://linux.fi/wiki/SSH) (heti alussa "peruskäyttö") tai `man ssh_config`.
 
 Testaa: `ssh laitos` (tai minkä nimen annoitkaan) pitäisi toimia, edelleen kysymättä salasanaa (paitsi aluksi kerran)!
 
-# [ssh-x11]
+# 9 [ssh-x11]
 
 Itse asiassa ssh ei ole pelkästään komentorivi, vaan sen kautta voidaan välittää myös graafinen X11-ympäristö! Toimii suorilta Ubuntussa ja macOS:ssä, kunhan asennat siihen X11:n (macOS:n asennuslevyltä tai uudemman [XQuartzin](http://xquartz.macosforge.org/landing/)). Windowsiin pitää asentaa rankempi [X11-palvelin](http://freedesktop.org/wiki/CygwinX/), tätäkään ei olla testattu.
 
@@ -116,9 +116,7 @@ Komenna: `ssh -Y laitos` (tai `ssh -Y tunnus@shell.cs.helsinki.fi` jos et tehnyt
 
 Kokeile käynnistää mikä tahansa graafinen ohjelma, esim. chromium-browser.
 
-**Älä kokeile seuraavaa Ubuntussa.** Voit myös käynnistää täyden Unity-työpöydän ylä- ja sivupalkkeineen: `gnome-session`. Hullua? Kuulemma tämä kaataa ainakin miniläppärin Ubuntun, joten omalla vastuulla! Sen sijaan macOS:ssä toimii ja voi olla hyödyllistäkin, jos satunnaisesti tarvitset rampaa Ubuntua.
-
-# [rsync]
+# 10 [rsync]
 
 Kopioi ohjelmalla [rsync](http://en.wikipedia.org/wiki/Rsync) jokin n. 1–10 megatavun kokoinen tiedosto (esim. digikameran alkuperäinen kuvatiedosto tai yksi mp3-tiedosto) palvelimen kotihakemistoosi.
 
@@ -133,7 +131,7 @@ Eli siirrä SAMA tiedosto uudestaan! Kumpi oli nopeampi? Lisäksi: rsync osaa te
 
 > Rsync toimii kuin aiemmin käytetty [scp](http://en.wikipedia.org/wiki/Secure_copy), joka kopioi tiedostoja ssh:n yli. Rsync ei kuitenkaan kopioi, vaan synkronoi: se ei kopioi muuttumattomia tiedostoja uudestaan, ja muuttuneista se kopioi ainoastaan muuttuneet kohdat. Tämä säästää rutkasti aikaa ja internet-kaistaa, ja on varmuuskopiointiin täydellinen (komentorivi)työkalu. Rsync on ihan mielettömän mainio!
 
-# [rsync-hakemisto]
+# 11 [rsync-hakemisto]
 
 Kopioi rsyncilla hakemisto (esim. ~/Documents) palvelimelle hakemistoon ~/bakup. Hakemiston kopiointi tapahtuu antamalla rsyncille käytännössä aina käytettävä parametri `-a`. Ks. `man rsync` tai [paras löytämäni tutoriaali vuodelta 2004](http://www.enterprisenetworkingplanet.com/netos/article.php/10951_1573881_2/rsync-A-Backup-Strategy-for-Modern-Times.htm).
 
@@ -141,7 +139,7 @@ Tavoite on, että ~/Documents on palvelimella hakemisto ~/bakup/Documents, ei ni
 
 **Huom.** rsync toimii eri tavoin riippuen, laitatko lähdehakemiston perään kauttamerkin "/". Yleensä et halua laittaa kauttamerkkiä, jolloin kopioidaan koko hakemisto, ei vain sen sisältöä.
 
-# [chmod-redux]
+# 12 [chmod-redux]
 
 Tarkistetaan & kerrataan että cs-kotihakemistossasi on järkevät oikeudet.
 
@@ -164,7 +162,7 @@ Tarkistetaan & kerrataan että cs-kotihakemistossasi on järkevät oikeudet.
     1. Jos hakemistolla on lukuoikeus (r) ryhmällä (g) tai muilla (o), muut opiskelijat pääsevät halutessaan katsomaan, mitä tiedostoja on tarjolla.
     2. Jos lisäksi tiedostoilla on lukuoikeus ryhmällä/muilla, pääsevät muut katsomaan myös itse tiedostot.
     3. Oletuksena uusiin tiedostoihin tulee lukuoikeudet kaikille. Muut eivät silti näe tiedostoja, jos tiedostot sisältävällä hakemistolla ei ole kulkuoikeutta (x) ryhmällä/muilla.
-    4. Laitoksen www-palvelin (Apache) kuuluu ryhmään muut (o). Jotta www-palvelin pääsee käsiksi public_html -hakemistoosi, on koko sen hakemistopolulle (/cs/fs/home/<tunnus>/public_html) annettava kulkuoikeus (x) muille (o). Tämä tehtiin tehtävässä [public_html].
+    4. Laitoksen www-palvelin (Apache) kuuluu ryhmään muut (o). Jotta www-palvelin pääsee käsiksi public_html -hakemistoosi, on koko sen hakemistopolulle (/cs/home/tunnus/public_html) annettava kulkuoikeus (x) muille (o). Tämä tehtiin tehtävässä [public_html].
     5. Lisäksi public_html sisältämille tiedostoille on annettava lukuoikeus (r) muille (o). Oikeudet voi saman tien antaa symmetrisesti kaikille (a) eli (ugo), niin kuin ne oletuksena tulevatkin.
     6. Jos public_html -hakemistolla on lukuoikeus vain sinulla, kukaan muu (mukaanlukien www-palvelin) ei näe hakemiston tiedostolistausta. Kuitenkin tiedostot, joilla on lukuoikeuksia, näkyy jos arvaa/tietää tiedostonimen. Esim. aiemmin käytetty http://www.cs.helsinki.fi/u/skaipiai/windows.svg näkyy internetiin & kaikille, vaikka public_html -hakemistoni tiedostolistaus ei näy.
     7. Mahdollinen index.html hakemistossa public_html (tai sen alihakemistoissa) estää kyseisen hakemiston tiedostolistauksen näkymisen julkiseen internetiin, mutta muut opiskelijat näkevät silti tiedostolistauksen laitoksen tiedostojärjestelmän kautta jos hakemistolla on lukuoikeus muilla kuin sinulla.
@@ -232,7 +230,7 @@ Voit kokeilla esimerkkiä tallentamalla yllä olevat sisennetyt 14 riviä (#-kom
 
 *Itse tehtävät ovat helpompia kuin tämä esimerkkitehtävä oli!*
 
-# [bash-kaiku]
+# 13 [bash-kaiku]
 
 Tee shell-skripti kaiku, joka tulostaa ruudulle kaikki sille annetut parametrit. Näin:
 
@@ -245,7 +243,7 @@ Tallenna kotihakemistoosi nimellä kaiku, anna tiedostolle suoritusoikeus ja kok
 
 HUOM: parametrien määrä voi olla mikä vaan, pitää toimia monella tai vähällä.
 
-# [bash-scripts]
+# 14 [bash-scripts]
 
 Luo kotihakemistoosi hakemisto scripts ja siirrä kaiku-skripti (tiedosto) sinne.
 
@@ -265,7 +263,7 @@ menee vaan yhä paremmin!
 >
 > `. "$HOME/.bashrc"`
 
-# [bash-wget-images]
+# 15 [bash-wget-images]
 
 Tee shell-skripti wget-images, joka komennolla [wget](http://en.wikipedia.org/wiki/Wget) hakee antamastasi www-osoitteesta kaikki kuvat (eli ainakin jpg- ja png-tiedostot) nykyiseen hakemistoon.
 
@@ -281,7 +279,7 @@ Ps. siinä vaiheessa kun skriptisi alkaa hakea loputtomasti tiedostoja mun inter
 
 > Näistä kahdesta ensimmäisestä shell-skriptistä olisi yhtä hyvin voinut tehdä aliaksen, koska 1) ne ovat lyhyitä (yhden rivin pituisia) ja 2) niiden muuttujat (käyttäjän/sinun antamat parametrit esim. $@) tulee komennon loppuun. Sen sijaan seuraavassa tehtävässä muuttujat tulevat komentojen ja parametrien väliin (vieläpä kahteen kertaan), jolloin alias ei enää käy.
 
-# [bash-manpdf]
+# 16 [bash-manpdf]
 
 Tee skripti manpdf, joka tekee annetusta mistä tahansa man-sivusta pdf-tiedoston. Esim. "man bash" → bash.pdf:
 
@@ -289,7 +287,7 @@ Tee skripti manpdf, joka tekee annetusta mistä tahansa man-sivusta pdf-tiedosto
 
 Tallenna scripts-hakemistoon, anna suoritusoikeus ja testaa esimerkiksi komennolla `manpdf cat`.
 
-# [cron]
+# 17 [cron]
 
 **Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users.cs.helsinki.fi` palvelimella.**
 
@@ -303,13 +301,13 @@ Suosittelemme tekemään näin: luo oma crontab-tiedosto, esim. "~/kron.tab". Li
 
 > **HUOM.** Cron-taulut ovat konekohtaisia. Jos teet tehtävää omalla koneella, kaikki on hyvin. Mutta laitoksen koneella huomio, että cron-taulu asennetaan sille koneelle jolle olet kirjautunut (esim. dhp-56). Jos vaihdat konetta, cron-taulu on taas tyhjä ja lisäksi aiempi cron-taulu jää päälle edelliselle koneelle. Kannattaa operoida cronia koneella users.cs.helsinki.fi.
 
-# [cron-delete]
+# 18 [cron-delete]
 
 **Jos teet tehtäviä laitoksella niin tee tämä tehtävä `users.cs.helsinki.fi` palvelimella.**
 
 Poista käytöstä höpsö kerran 30 minuutissa tiedostoon kirjoittava cronisi. Jos haluat tehdä omaan käyttöön croneja, voit tehdä ne myöhemmin.
 
-# [bash-thumb]
+# 19 [bash-thumb]
 
 Tee kuvankäsittelyskripti thumb, joka tekee parametriksi annetuista kuvatiedostoista eri-kuvakokoiset versiot [ImageMagickin](http://www.imagemagick.org/) [convert](http://www.imagemagick.org/script/convert.php)-komennolla.
 
