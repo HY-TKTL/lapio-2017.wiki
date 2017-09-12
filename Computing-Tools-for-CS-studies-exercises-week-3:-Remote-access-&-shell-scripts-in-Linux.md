@@ -14,7 +14,7 @@ On campus you can connect your laptop or netbook to the internet wirelessly. The
 
 In the task [ssh] we connected to the remote server at shell.cs.helsinki.fi.
 
-Connect to the server at *users.cs.helsinki.fi* using ssh.
+Connect to the server at *users2017.cs.helsinki.fi* using ssh.
 
 Type `ls -l` into the terminal, to see the directory contents. Please **read the README file mentioned in the login message** as well.
 
@@ -152,7 +152,7 @@ This task is about checking and reviewing csfs home directory, to make sure it h
 	1. If the directory has read permissions (r) for group (g), or other (o), other students can take a look at what files you have available.
 	2. If files have read permissions for group/other, other students can also take a look at the files themselves.
 	3. By default, new files will have read permissions for everyone. However, others will not see the files if the directory containing the files does not have execute permissions (x) for group/other.
-	4. The department’s web server (Apache) belongs to the group other (o). For the web server to have access to the public_html directory, the full path to the directory (e.g. /cs/fs/home/skaipiai/public_html) must have execute permissions (x) set for other (o). This was done in the task [public_html].
+	4. The department’s web server (Apache) belongs to the group other (o). For the web server to have access to the public_html directory, the full path to the directory (e.g. /cs/home/username/public_html) must have execute permissions (x) set for other (o). This was done in the task [public_html].
 	5. In addition, all the files in public_html should be given read permissions (r) for other (o). You can give permissions symmetrically to all users (a), which means to (ugo) (this is the default behaviour for new files you create).
 	6. If the directory public_html is set to be read only by you, no one else (including the web server) will not see the directory listing. However, individual files that have read permissions set will be accessible, if one knows (or can guess) the filename. For example, the icon at http://www.cs.helsinki.fi/u/skaipiai/windows.svg that we used before is visible to all the internets, even though the public_html directory listing is not.
 	7. If you have an index.html file in your public_html directory (or its subdirectories), it will automatically prevent the directory listing from being seen on the Internet, but other students at the department may still be able to view your file listing through the department’s file system if the directory has read access set for others than yourself.
@@ -292,7 +292,7 @@ Log file: You should write a script for the cron that appends (adds to the end) 
 
 Recommended workflow: create your own crontab file, for example "~/kron.tab". You should add a row to your kron.tab that executes your Log file script once a minute. It comes into use with the command `crontab ~/kron.tab`. If it prints nothing, it went through! Check the cron manual from the internet! You can see the current crontab with the commant `crontab -l`.
 
-> NOTE. Crontabs are per-computer. If you are doing this exercise with your home computer or laptop, everything is fine. BUT if you are using department’s workstations you should take into account that the crontab is installed on the workstation you are logged into (the computer itself). If you change workstations, crontab is empty again AND your previous crontab is still running on the previous workstation. **If you do not have another computer to use, put your crontab to the `users.cs.helsinki.fi`**!
+> NOTE. Crontabs are per-computer. If you are doing this exercise with your home computer or laptop, everything is fine. BUT if you are using department’s workstations you should take into account that the crontab is installed on the workstation you are logged into (the computer itself). If you change workstations, crontab is empty again AND your previous crontab is still running on the previous workstation. **If you do not have another computer to use, put your crontab to the `users2017.cs.helsinki.fi`**!
 
 # [cron-delete]
 
