@@ -105,8 +105,6 @@ Command: `ssh -Y department` (or `ssh -Y username@shell.cs.helsinki.fi` if you d
 
 Try to run any graphical application, such as `chromium-browser` or `gedit`.
 
-You can also run an entire GNOME desktop, complete with the top and bottom bars: `gnome-session`. Nuts or what? **Warning:** doing this will probably crash your local GUI if you’re running Ubuntu. It does work fine in macOS and might even be useful in case you sometimes need to run a crippled Ubuntu session.
-
 # [rsync]
 
 Use [rsync](http://en.wikipedia.org/wiki/Rsync) to copy a largish file (about 1-10 megabytes in size, an mp3-file or a full-size photo will do fine) from your local computer to the departments server.
