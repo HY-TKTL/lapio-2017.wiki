@@ -9,5 +9,10 @@ After the course there will be a mandatory feedback form that you will need to f
 Deadlines for the exercises:
 
 Week 1: 8.9.2016 at 23:59:59
+Week 2: 15.9.2016 at 23:59:59
+Week 3: 22.9.2016 at 23:59:59
+Week 4: 29.9.2016 at 23:59:59
+
+
 
 If you encounter problems that nobody can solve in the paja, please ask in our Telegram group (join at https://t.me/tktlapio) or email the course lecturer at chra (at) cs.helsinki.fi
