@@ -9,8 +9,11 @@ Kurssin lopuksi jokaisen tulee täyttää myöhemmin ilmestyvä palautelomake. P
 Tehtävien deadlinet:
 
 Viikko 1: 8.9.2017 klo 23:59:59
+
 Viikko 2: 15.9.2017 klo 23:59:59
+
 Viikko 3: 22.9.2017 klo 23:59:59
+
 Viikko 4: 29.9.2017 klo 23:59:59
 
 Jos kohtaat ongelmia joita pajassa ei pystytä ratkomaan, voit liittyä kurssin Telegram ryhmään linkistä https://t.me/tktlapio tai ota yhteyttä kurssin opettajaan sähköpostitse chra (ät) cs.helsinki.fi
