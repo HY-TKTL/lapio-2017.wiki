@@ -11,3 +11,9 @@ The paja hours for the second week are here:
 |Monday 11.9 |Tuesday 12.9 |Wednesday 13.9 |Thursday 14.9 |Friday 15.9|
 |:--------|:------|:----------|:------|:--------|
 | 14-16 | 14-16 | 12-14 | 12-14 | 12-18 |
+
+The paja hours for the third week:
+
+|Monday 17.9 |Tuesday 18.9 |Wednesday 19.9 |Thursday 20.9 |Friday 21.9|
+|:--------|:------|:----------|:------|:--------|
+| 12-14 | 14-16 | 12-14 | 14-16 | 12-18 |
