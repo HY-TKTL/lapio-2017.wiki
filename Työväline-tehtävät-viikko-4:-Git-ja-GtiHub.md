@@ -144,7 +144,7 @@ Anna anonyymiä [kurssipalautetta](https://ilmo.cs.helsinki.fi/kurssit/servlet/V
 
 Tehtävät loppuvat tähän.
 
-Kurssilla ei ole koetta, vaan pakollinen itsearviointi. Tee se [täällä](https://goo.gl/forms/wUqHELEcab9EaeUu1), jotta saat kurssiarvosanan.
+Kurssilla ei ole koetta, vaan pakollinen itsearviointi. Tee se [täällä](https://goo.gl/forms/wUqHELEcab9EaeUu1), jotta saat kurssiarvosanan. Itseisarviointi on tehtävä 1.10 mennessä.
 
 ## Tarkistuspiste
 
