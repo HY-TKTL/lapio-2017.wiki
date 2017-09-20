@@ -137,7 +137,7 @@ Give out anonymous [course feedback](https://ilmo.cs.helsinki.fi/kurssit/servlet
 
 This is the end of the exercises.
 
-There's no course exam, only a mandatory self assessment. Do it [here](https://goo.gl/forms/wUqHELEcab9EaeUu1) in order to get a grade from the course.
+There's no course exam, only a mandatory self assessment. Do it [here](https://goo.gl/forms/wUqHELEcab9EaeUu1) in order to get a grade from the course. The deadline is 1.10.!
 
 # Checkpoint
 
