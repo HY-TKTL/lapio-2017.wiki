@@ -139,7 +139,7 @@ This is the end of the exercises.
 
 There's no course exam, only a mandatory self assessment. Do it [here](https://goo.gl/forms/wUqHELEcab9EaeUu1) in order to get a grade from the course.
 
-Checkpoint
+# Checkpoint
 
 Last week we had a couple of risky exercises. It is possible that you have abandoned cronjobs running around paja computers & some shady unprotected ssh keys in your home dir. Or maybe your .htaccess file has slipped into the wrong dir and prevents the world from seeing your website. Let us get these fixed.
 
