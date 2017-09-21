@@ -114,7 +114,7 @@ Itse asiassa ssh ei ole pelkästään komentorivi, vaan sen kautta voidaan väli
 
 Komenna: `ssh -Y laitos` (tai `ssh -Y tunnus@shell.cs.helsinki.fi` jos et tehnyt edellisiä tehtäviä)
 
-Kokeile käynnistää mikä tahansa graafinen ohjelma, esim. chromium-browser.
+Kokeile käynnistää mikä tahansa graafinen ohjelma, esim. Chromium-selain komennolla `chromium-browser`.
 
 # 10 [rsync]
 
