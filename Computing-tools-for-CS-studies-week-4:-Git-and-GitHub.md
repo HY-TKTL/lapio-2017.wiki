@@ -47,7 +47,7 @@ In the last exercise we chose what to add to the next commit. Next we'll wrap up
 
 # 8. [git-push]
 Once your commit is created, you can publish it by pushing it to GitHub.
-Run `git push -u origin master` to share your changes. The command configures that you push to and pull from the master-branch of the remote `origin` (which you defined in [git-init]). Check that your changes are shown in GitHub.
+Run `git push -u origin master` to share your changes. The command configures that you push to and fetch from the master-branch of the remote `origin` (which you defined in [git-repo]). From now on `git push` is enough. Check that your changes are shown in GitHub.
 
 # 9. [git-pull]
 There are now two versions of the same project: the one one your computer (local) and the one on GitHub (remote). Let's see what happens, if these to states don't always stay exactly the same.
