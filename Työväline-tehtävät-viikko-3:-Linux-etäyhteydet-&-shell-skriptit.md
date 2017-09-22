@@ -98,6 +98,8 @@ Luo paikallisen tietokoneen *~/.ssh* -hakemistoon julkinen ja salainen avainpari
 
 Testaa: `ssh tunnus@shell.cs.helsinki.fi`.
 
+> Jos ei ssh kysyy silti salasanaa koita `ssh -i ~/.ssh/id_rsa tunnus@shell.cs.helsinki.fi` Tämä täsmentää käytettävän avaimen. Vaihda tarvittaessa `~/.ssh/id_rsa` avaimesi polkuun.
+
 **HUOM: Sinun on _pakko_ antaa ssh-avaimelle salasana, se sanotaan laitoksen käyttöehdoissa. KOSKA TIETOTURVA!**
 
 > Kun annat passphrasen, voi tuntua vähän tyhmältä: nyt sen sijaan, että ssh-palvelin kysyy sinulta laitoksen salasanaa, ssh kysyykin ssh-avaimen passphrasea, jonka kaiken lisäksi tulisi olla eri kuin laitoksen salasana. Mutta: ongelman ratkaisee ssh-agent, joka pitää passphrasen muistissaan niin kauan, kunnes käynnistät koneen uudestaan. Oppaista löytyy (komento [ssh-add](http://linux.die.net/man/1/ssh-add) lisää ssh-avaimen muistiin). Tämä on suositeltava menettely. Bonuksena macOS:ssä [keychain hoitaa kaiken](https://help.github.com/articles/working-with-ssh-key-passphrases) automaattisesti.
