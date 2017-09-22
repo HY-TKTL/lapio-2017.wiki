@@ -52,7 +52,7 @@ Edellisessä tehtävässä valittiin, mitä lisätään committiin. Seuraavaksi 
 
 # 8. [git-push]
 Kun commit on luotu, voidaan se julkaista puskemalla se GitHubiin.
-Aja `git push -u origin master` julkaistaksesi muutokset. Komennossa määrität, että haluat julkaista ja hakea tietoa originin (jonka määritit tehtävässä [git repo]) master-branchiin. Käy tarkistamassa GitHubista, että `lapio_vko4.txt` näkyy.
+Aja `git push -u origin master` julkaistaksesi muutokset. Komennossa määrität, että haluat julkaista ja hakea tietoa originin (jonka määritit tehtävässä [git repo]) master-branchiin. Kun nämä on kerran määritetty, pelkkä `git push` riittää. Käy tarkistamassa GitHubista, että `lapio_vko4.txt` näkyy.
 
 # 9. [git-pull]
 Samasta projektista on nyt olemassa kaksi versiota: se, joka on koneellasi (local), ja se, joka on GitHubissa (remote). Katsotaan seuraavaksi, mitä käy, kun nämä kaksi tilaa eivät ole aina täysin samat.
