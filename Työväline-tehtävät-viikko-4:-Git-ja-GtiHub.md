@@ -29,12 +29,13 @@ Jos et ole tottunut vim-editorin käyttäjä, muuta gitin oletuseditoriksi nano:
 
 Luo GitHubissa uusi projekti, eli kavereiden kesken repo. Jos et ole jo hankkinut GitHubin [student-packia](https://education.github.com/)(mikä ehdottomasti kannattaa) tai et maksa GitHubin käytöstä, projektin on pakko olla julkinen. **Älä luo tälle projektille valmiiksi READMEa tai lisenssiä.** Niiden kuuluu olla kaikissa koodiprojekteissa, mutta tässä tapauksessa ne saattaisivat aiheuttaa konfliktin remotea lisättäessä.
 
-[Ohjeet](https://help.github.com/articles/creating-a-new-repository/)
+[Ohjeet uuden repon luomiseksi](https://help.github.com/articles/creating-a-new-repository/).
+
 Liitä GitHubin repo projektisi, jolloin siitä tulee projektin remote. [Ohjeet jälleen GitHubista](https://help.github.com/articles/adding-a-remote/).
 
 
 # 6. [add-to-commit]
-Tietoa lisätään Gittiin committeina. Commit on eräänlainen paketti muutoksia. Sitä voi myös ajatella uutena askeleena kohti valmista projektia. Esimerkiksi ohjelmaa koodattaessa on uuden toiminnallisuuden lisääminen voitaisiin luontevasti paketoida yhteen committiin.
+Tietoa lisätään Gittiin committeina. Commit on eräänlainen paketti muutoksia. Sitä voi myös ajatella uutena askeleena kohti valmista projektia. Esimerkiksi ohjelmaa koodattaessa uuden toiminnallisuuden lisääminen voitaisiin luontevasti paketoida yhteen committiin.
 
 Luo uuteen kansioon tiedosto `lapio_vko4.txt`. Aja tämän jälkeen `git status`. Jos tiedoston nimi on punaisella (`Untracked files` tai myöhemmin `Not staged for commit`), muutoksia sen sisällä ei olla lisäämässä seuraavaan committiin. Lisää se seuraavaan committiin komennolla `git add` (muista käyttää tab-täydennystä).
 
