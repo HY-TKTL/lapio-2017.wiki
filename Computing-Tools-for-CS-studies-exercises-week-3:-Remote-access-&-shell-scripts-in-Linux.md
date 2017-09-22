@@ -48,7 +48,7 @@ It is often easier to use a graphical scp-interface:
 - macOS ([Cyberduck](https://cyberduck.io/), [FileZilla](https://filezilla-project.org/))
 - Ubuntu ([FileZilla](https://filezilla-project.org/)).
 
-The file transfer protocol you’re using is sftp.
+The file transfer protocol you’re using is ssh.
 
 Install one of these (depending on your operating system) and connect to the department (shell.cs.helsinki.fi).
 
