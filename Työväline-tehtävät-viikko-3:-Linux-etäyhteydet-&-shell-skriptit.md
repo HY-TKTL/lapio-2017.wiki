@@ -58,7 +58,7 @@ Oikeasti on usein helpompaa käyttää graafista scp-käyttöliittymää:
 - maxOS:lle [Cyberduck](https://cyberduck.io/)
 - Ubuntulle esim. [FileZilla](https://filezilla-project.org/).
 
-Ohjelmien kysymä protokolla on sftp.
+Ohjelmien kysymä protokolla on ssh.
 
 Asenna jokin näistä (riippuen käyttöjärjestelmästäsi) ja ota yhteys laitokselle (shell.cs.helsinki.fi).
 
