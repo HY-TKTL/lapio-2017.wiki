@@ -1,6 +1,6 @@
 # Versionhallinta: Git ja GitHub
 
-Git is a version control system, which enables storing and publishing code. Git does not only keep a backup of one's code but also facilitates participating in other people's projects according to the open-source principles. GitHub is a service which stores Git-projects. Git and GitHub are used in our university in solo and group projects and are also common in the working life.
+Git is a version control system, which enables storing and publishing code. It remembers the state of the code in different steps of the project. Git does not only keep a backup of one's code but also facilitates participating in other people's projects according to the open-source principles, which emphasize openness and collaboration. GitHub is a service which stores Git-projects. Git and GitHub are used in our university in solo and group projects and are also common in the working life.
 
 # 1. [GitHub]
 If you didn't create a GitHub account on the first week or install Git, do it now. Git is already on all of the department's computers as well as all Ubuntu installs. You will be building a sort of portfolio on GitHub, so make sure to choose a neat username.
@@ -23,10 +23,10 @@ Then run `git init` inside the folder, which creates a hidden subfolder `.git`. 
 
 If you're not used to using the vim-editor, switch nano to be the default editor: `git config --global core.editor nano`.
 
-In Windows use notepad onstead of nano.
+In Windows use notepad instead of nano.
 
 # 5. [git-repo]
-Create a new project (a repo) on GitHub. If haven't gotten your [student-pack](https://education.github.com/)(which you probably should, it's a good deal), or you're not paying for useing GitHub, your repo has to be public. **Don't initialize a README or a license.** You should have a these two in all your code projects, but in this example they would just cause problems when configuring the remote.
+Create a new project (a repo) on GitHub. If haven't gotten your [student-pack](https://education.github.com/)(which you probably should, it's a good deal), or you're not paying for using GitHub, your repo has to be public. **Don't initialize a README or a license.** You should have a these two in all your code projects, but in this example they would just cause problems when configuring the remote.
 
 [Instructions once again from GitHub](https://help.github.com/articles/creating-a-new-repository/). 
 Add your GitHub-remote to your project [like this](https://help.github.com/articles/adding-a-remote/).
