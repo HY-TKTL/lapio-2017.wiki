@@ -1,6 +1,6 @@
 # Versionhallinta: Git ja GitHub
 
-Git is a version control system, which enables storing and publishing code. It remembers the state of the code in different steps of the project. Git does not only keep a backup of one's code but also facilitates participating in other people's projects according to the open-source principles, which emphasize openness and collaboration. GitHub is a service which stores Git-projects. Git and GitHub are used in our university in solo and group projects and are also common in the working life.
+Git is a version control system, which enables storing and publishing code. It remembers the state of the code in different steps of the project, so that one can return to a previous state, if something goes wrong in development. Git does not only keep a backup of one's code but also facilitates participating in other people's projects according to the open-source principles, which emphasise openness and collaboration. GitHub is a service which stores Git-projects. Git and GitHub are used in our university in solo and group projects and are also common in the working life.
 
 # 1. [GitHub]
 If you didn't create a GitHub account on the first week or install Git, do it now. Git is already on all of the department's computers as well as all Ubuntu installs. You will be building a sort of portfolio on GitHub, so make sure to choose a neat username.
