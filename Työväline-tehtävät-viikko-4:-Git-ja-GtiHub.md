@@ -25,6 +25,8 @@ Tämän jälkeen aja komento
 
 Jos et ole tottunut vim-editorin käyttäjä, muuta gitin oletuseditoriksi nano: `git config --global core.editor nano`.
 
+Windowsissa vaihda nanon paikalle notepad.
+
 # 5. [git-repo]
 
 Luo GitHubissa uusi projekti, eli kavereiden kesken repo. Jos et ole jo hankkinut GitHubin [student-packia](https://education.github.com/)(mikä ehdottomasti kannattaa) tai et maksa GitHubin käytöstä, projektin on pakko olla julkinen. **Älä luo tälle projektille valmiiksi READMEa tai lisenssiä.** Niiden kuuluu olla kaikissa koodiprojekteissa, mutta tässä tapauksessa ne saattaisivat aiheuttaa konfliktin remotea lisättäessä.
