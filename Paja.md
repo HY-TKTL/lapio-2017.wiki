@@ -22,5 +22,11 @@ Kolmannen viikon paja-ajat:
 |:--------|:------|:----------|:------|:--------|
 | 12-14 | 14-16 | 12-14 | 14-16 | 12-18 |
 
+Viimeisen viikon paja-ajat:
+
+|Maanantai 24.9 |Tiistai 25.9 |Keskiviikko 26.9 |Torstai 27.9 |Perjantai 28.9|
+|:--------|:------|:----------|:------|:--------|
+| 12-14 | 12-14 | 12-14 | 14-16 | 12-18 |
+
 
 Paja on ensisijaisesti luokassa BK107, ellei siellä ole jotain muuta opetusta. Jos on, niin paja siirtyy luokkaan B221.
