@@ -1,6 +1,6 @@
 # Versionhallinta: Git ja GitHub
 
-Git on eräs versionhallinta-työkalu, jonka avulla voidaan säilöä ja julkaista koodia. Git ei ole pelkästään varmuuskopiovarasto, joka säilöö koodia projektin eri vaiheista. Se mahdollistaa myös toisten projektiin osallistumen open source -periaatteiden mukaan, joissa korostetaan yhteistyötä ja avoimuutta. GitHub on palvelu, joka säilyttää Git-projekteja. Gittiä ja GitHubia käytetään yliopistolla yksilö- ja ryhmätöissä, sekä yleisesti työelämässä.
+Git on eräs versionhallinta-työkalu, jonka avulla voidaan säilöä ja julkaista koodia. Git ei ole pelkästään varmuuskopiovarasto, joka säilöö koodia projektin eri vaiheista. Tämä mahdollistaa myös projektin vanhaan versioon palaamisen, jos jokin menee pieleen uutta koodia lisättäessä. Git mahdollistaa myös toisten projektiin osallistumisen open source -periaatteiden mukaan, joissa korostetaan yhteistyötä ja avoimuutta. GitHub on palvelu, joka säilyttää Git-projekteja. Gittiä ja GitHubia käytetään yliopistolla yksilö- ja ryhmätöissä, sekä yleisesti työelämässä.
 
 # 1. [GitHub]
 Jos et luonut GitHub-käyttäjää ekalla viikolla, tai asentanut Gittiä koneellesi, tee se nyt. Git on valmiiksi laitoksen koneilla ja kaikissa Ubuntu-asennuksissa. GitHubin rakennetaan eräänlainen portfolio, jonka voi linkata myös CV:hen, kannattaa siis valita siisti käyttäjänimi.
