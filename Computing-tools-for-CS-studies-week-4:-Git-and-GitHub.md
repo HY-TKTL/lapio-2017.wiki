@@ -12,7 +12,7 @@ Add your public key to GitHub, if you haven't already, so using Git gets easier.
 
 
 # 3. [email]
-Configure your name and email address to Git, so your changes you make can be associated to your account. GitHub has [instructions]( https://help.github.com/articles/setting-your-commit-email-address-in-git/) for that as well. If you want to keep your email private, GitHub offers a special [noreply-email]( https://help.github.com/articles/about-commit-email-addresses/).
+Configure your name and email address to Git, so the changes you make can be associated with your account. GitHub has [instructions]( https://help.github.com/articles/setting-your-commit-email-address-in-git/) for that as well. If you want to keep your email private, GitHub offers a special [noreply-email]( https://help.github.com/articles/about-commit-email-addresses/).
 
  **Read the Note!** The form of you noreply-email depends on when you created your account. If you signed up on this course you have to set your email to private in your settings to get your noreply-email.
 
@@ -21,7 +21,9 @@ Let's create our own project and learn more about Git.
 Open the terminal and create a new folder.
 Then run `git init` inside the folder, which creates a hidden subfolder `.git`. When you now run `git status` you should have the words `On branch master` printed out.
 
-If you're not used to using the vim-editor, switch nano to the default editor: `git config --global core.editor nano`.
+If you're not used to using the vim-editor, switch nano to be the default editor: `git config --global core.editor nano`.
+
+In Windows use notepad onstead of nano.
 
 # 5. [git-repo]
 Create a new project (a repo) on GitHub. If haven't gotten your [student-pack](https://education.github.com/)(which you probably should, it's a good deal), or you're not paying for useing GitHub, your repo has to be public. **Don't initialize a README or a license.** You should have a these two in all your code projects, but in this example they would just cause problems when configuring the remote.
