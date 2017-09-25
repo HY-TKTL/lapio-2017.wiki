@@ -40,7 +40,7 @@ Liitä GitHubin repo projektisi, jolloin siitä tulee projektin remote. [Ohjeet 
 # 6. [add-to-commit]
 Tietoa lisätään Gittiin committeina. Commit on eräänlainen paketti muutoksia. Sitä voi myös ajatella uutena askeleena kohti valmista projektia. Esimerkiksi ohjelmaa koodattaessa uuden toiminnallisuuden lisääminen voitaisiin luontevasti paketoida yhteen committiin.
 
-Luo uuteen kansioon tiedosto `lapio_vko4.txt`. Aja tämän jälkeen `git status`. Jos tiedoston nimi on punaisella (`Untracked files` tai myöhemmin `Not staged for commit`), muutoksia sen sisällä ei olla lisäämässä seuraavaan committiin. Lisää se seuraavaan committiin komennolla `git add` (muista käyttää tab-täydennystä).
+Luo aikaisemmin luomaasi projektikansioon tiedosto `lapio_vko4.txt`. Aja tämän jälkeen `git status`. Jos tiedoston nimi on punaisella (`Untracked files` tai myöhemmin `Not staged for commit`), muutoksia sen sisällä ei olla lisäämässä seuraavaan committiin. Lisää se seuraavaan committiin komennolla `git add` (muista käyttää tab-täydennystä).
 
 Jos lisäät lapio-tiedoston Gittiin ja ajat `git status`, näkyy tiedosto nyt `Changes to be commited`-otsikon alla vihreällä.
 
