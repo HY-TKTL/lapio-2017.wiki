@@ -3,7 +3,7 @@
 Git on eräs versionhallinta-työkalu, jonka avulla voidaan säilöä ja julkaista koodia. Git ei ole pelkästään varmuuskopiovarasto, joka säilöö koodia projektin eri vaiheista. Tämä mahdollistaa myös projektin vanhaan versioon palaamisen, jos jokin menee pieleen uutta koodia lisättäessä. Git mahdollistaa myös toisten projektiin osallistumisen open source -periaatteiden mukaan, joissa korostetaan yhteistyötä ja avoimuutta. GitHub on palvelu, joka säilyttää Git-projekteja. Gittiä ja GitHubia käytetään yliopistolla yksilö- ja ryhmätöissä, sekä yleisesti työelämässä.
 
 # 1. [GitHub]
-Jos et luonut GitHub-käyttäjää ekalla viikolla, tai asentanut Gittiä koneellesi, tee se nyt. Git on valmiiksi laitoksen koneilla ja kaikissa Ubuntu-asennuksissa. GitHubin rakennetaan eräänlainen portfolio, jonka voi linkata myös CV:hen, kannattaa siis valita siisti käyttäjänimi.
+Jos et luonut GitHub-käyttäjää ekalla viikolla, tai asentanut Gittiä koneellesi, tee se nyt. Käytämme näissä ohjeissa Gittiä terminaalin kautta. Git on valmiiksi laitoksen koneilla ja kaikissa Ubuntu-asennuksissa, voit siis tehdä tehtävät laitoksella. GitHubin rakennetaan eräänlainen portfolio, jonka voi linkata myös CV:hen, kannattaa siis valita siisti käyttäjänimi.
 
 # 2. [ssh-git]
 Jos et ole tehnyt viikon 3 [ssh-key-tehtävää](https://github.com/HY-TKTL/lapio-2017/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-3:-Linux-et%C3%A4yhteydet-&-shell-skriptit#7-ssh-avaimet), tee se ensin. Myös GitHubilla on ssh-avaimen luomiseksi [ohjeet](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/).
