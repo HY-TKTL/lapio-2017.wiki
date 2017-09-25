@@ -11,7 +11,7 @@ Jos et ole tehnyt viikon 3 [ssh-key-tehtävää](https://github.com/HY-TKTL/lapi
 Lisää julkinen ssh-avaimesi GitHubin käyttäjällesi, jos et ole sitä vielä tehnyt, jotta gitin käyttö helpottuu.
 [Ohjeet GitHubissa](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
-Saat tulostettua ssh-avaimen terminaaliisi komennolla `cat [avaintiedoston nimi]`, jos et halua asentaa uutta ohjelmaa, kuten ylläolevien ohjeiden ensimmäisessä kohdassa ehdotetaan.
+Saat tulostettua ssh-avaimen terminaaliisi komennolla `cat avaintiedostonNimi` ja kopioida sen käsin, jos et halua asentaa uutta ohjelmaa, kuten GitHubin ohjeiden ensimmäisessä kohdassa ehdotetaan.
 
 # 3. [email]
 Liitä nimesi ja sähköpostiosoitteesi Gitiin, jotta tekemäsi muutokset voidaan liittää sinuun. GitHub tarjoaa siihen [ohjeet]( https://help.github.com/articles/setting-your-commit-email-address-in-git/). Jos et halua sähköpostiasi julkiseksi, GitHub tarjoaa erityisen [noreply-sähköpostiosoitteen]( https://help.github.com/articles/about-commit-email-addresses/).
