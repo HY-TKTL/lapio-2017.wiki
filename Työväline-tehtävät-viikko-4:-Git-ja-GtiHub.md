@@ -8,9 +8,10 @@ Jos et luonut GitHub-käyttäjää ekalla viikolla, tai asentanut Gittiä koneel
 # 2. [ssh-git]
 Jos et ole tehnyt viikon 3 [ssh-key-tehtävää](https://github.com/HY-TKTL/lapio-2017/wiki/Ty%C3%B6v%C3%A4line-teht%C3%A4v%C3%A4t-viikko-3:-Linux-et%C3%A4yhteydet-&-shell-skriptit#7-ssh-avaimet), tee se ensin. Myös GitHubilla on ssh-avaimen luomiseksi [ohjeet](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/).
 
-Lisää julkinen ssh-avaimesi GitHubiin, jos et ole sitä vielä tehnyt, jotta gitin käyttö helpottuu.
+Lisää julkinen ssh-avaimesi GitHubin käyttäjällesi, jos et ole sitä vielä tehnyt, jotta gitin käyttö helpottuu.
 [Ohjeet GitHubissa](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
+Saat tulostettua ssh-avaimen terminaaliisi komennolla `cat [avaintiedoston nimi]`, jos et halua asentaa uutta ohjelmaa, kuten ylläolevien ohjeiden ensimmäisessä kohdassa ehdotetaan.
 
 # 3. [email]
 Liitä nimesi ja sähköpostiosoitteesi Gitiin, jotta tekemäsi muutokset voidaan liittää sinuun. GitHub tarjoaa siihen [ohjeet]( https://help.github.com/articles/setting-your-commit-email-address-in-git/). Jos et halua sähköpostiasi julkiseksi, GitHub tarjoaa erityisen [noreply-sähköpostiosoitteen]( https://help.github.com/articles/about-commit-email-addresses/).
