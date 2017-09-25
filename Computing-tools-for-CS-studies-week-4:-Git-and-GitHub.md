@@ -10,6 +10,7 @@ If you didn't do the [ssh-key-task](https://github.com/HY-TKTL/lapio-2017/wiki/C
 
 Add your public key to GitHub, if you haven't already, so using Git gets easier.[Instructions by GitHub](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/).
 
+You can also print the contents of a file to the terminal with the command `cat filename` and copy it from there if you do not want to install the program suggested in the first part of the GitHub-instructions.
 
 # 3. [email]
 Configure your name and email address to Git, so the changes you make can be associated with your account. GitHub has [instructions]( https://help.github.com/articles/setting-your-commit-email-address-in-git/) for that as well. If you want to keep your email private, GitHub offers a special [noreply-email]( https://help.github.com/articles/about-commit-email-addresses/).
