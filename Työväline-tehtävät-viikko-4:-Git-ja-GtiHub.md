@@ -36,6 +36,8 @@ Luo GitHubissa uusi projekti, eli kavereiden kesken repo. Jos et ole jo hankkinu
 
 Liitä GitHubin repo projektisi, jolloin siitä tulee projektin remote. [Ohjeet jälleen GitHubista](https://help.github.com/articles/adding-a-remote/).
 
+Jos SSH-avaimesi on liitetty GitHubiin, voit lisätä repon URLin muodossa `git@github.com:KÄYTTÄJÄNIMI/REPONNIMI.git`.
+
 
 # 6. [add-to-commit]
 Tietoa lisätään Gittiin committeina. Commit on eräänlainen paketti muutoksia. Sitä voi myös ajatella uutena askeleena kohti valmista projektia. Esimerkiksi ohjelmaa koodattaessa uuden toiminnallisuuden lisääminen voitaisiin luontevasti paketoida yhteen committiin.
