@@ -36,7 +36,7 @@ Luo GitHubissa uusi projekti, eli kavereiden kesken repo. Jos et ole jo hankkinu
 
 Liitä GitHubin repo projektisi, jolloin siitä tulee projektin remote. [Ohjeet jälleen GitHubista](https://help.github.com/articles/adding-a-remote/).
 
-Jos SSH-avaimesi on liitetty GitHubiin, voit lisätä repon URLin muodossa `git@github.com:KÄYTTÄJÄNIMI/REPONNIMI.git`.
+Jos SSH-avaimesi on liitetty GitHubiin, voit remotea lisätessäsi käyttää URLin sijaan muotoa `git@github.com:KÄYTTÄJÄNIMI/REPONNIMI.git`.
 
 
 # 6. [add-to-commit]
