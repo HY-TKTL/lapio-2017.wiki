@@ -51,7 +51,7 @@ Lisää seuraavaksi tekstiä tiedostoon `lapio_vko4.txt` vähintään kolme rivi
 Jos olet lisännyt gitin committiin jotain vahingossa, miten saat sen pois? Vinkki: `git status` auttaa.
 
 # 7. [git-commit]
-Edellisessä tehtävässä valittiin, mitä lisätään committiin. Seuraavaksi paketoidaan itse commit kasaan. Jokaisella commitilla on otsikko, joka kuvaa siinä tehtyjä muutoksia. Aja `git commit -m "[kuvaava viesti]"`, jossa kerrot selkeästi alle 50 merkissä, mitä teit edellisen commitin jälkeen. Jos komennosta jättää vivun `-m` pois, tekstieditori aukeaa, ja voit kirjoittaa pidemmän viestin otsikon alle.
+Edellisessä tehtävässä valittiin, mitä lisätään committiin. Seuraavaksi paketoidaan itse commit kasaan. Jokaisella commitilla on otsikko, joka kuvaa siinä tehtyjä muutoksia. Aja `git commit -m "kuvaava viesti"`, jossa kerrot selkeästi alle 50 merkissä, mitä teit edellisen commitin jälkeen. Jos komennosta jättää vivun `-m` pois, tekstieditori aukeaa, ja voit kirjoittaa pidemmän viestin otsikon alle.
 
 # 8. [git-push]
 Kun commit on luotu, voidaan se julkaista puskemalla se GitHubiin.
