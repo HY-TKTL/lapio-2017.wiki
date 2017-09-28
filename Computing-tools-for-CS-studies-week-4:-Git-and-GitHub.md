@@ -1,4 +1,4 @@
-# Versionhallinta: Git ja GitHub
+# Version Control: Git ja GitHub
 
 Git is a version control system, which enables storing and publishing code. It remembers the state of the code in different steps of the project, so that one can return to a previous state, if something goes wrong in development. Git does not only keep a backup of one's code but also facilitates participating in other people's projects according to the open-source principles, which emphasise openness and collaboration. GitHub is a service which stores Git-projects. Git and GitHub are used in our university in solo and group projects and are also common in the working life.
 
