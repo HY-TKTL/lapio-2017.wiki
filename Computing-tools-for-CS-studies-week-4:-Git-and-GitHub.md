@@ -73,6 +73,8 @@ Again, add text to `lapio_week4.txt` via GitHub. Add some changes locally as wel
 
 Try pulling from GitHub. It won't work, because you have **uncommited** local changes. In these situations you can put your changes away momentarily in the stash with `git stash`. Open `lapio_week4.txt` without changing anything, can you see your favorite exercise? Also run `git status`, are there any staged changes? All local, uncommited changes are hidden in the stash, and you can pull. You can retrieve your changes with `git stash pop`. Check that your fave exercise is back in `lapio_week4.txt`.
 
+If "CONFLICT" is printed out, you'll get help from the exercise 12.
+
 To stash untracked files, the command must be run with the option `-u`.
 
 # 11. [merge]
