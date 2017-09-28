@@ -32,8 +32,8 @@ Create a new project (a repo) on GitHub. If haven't gotten your [student-pack](h
 [Instructions once again from GitHub](https://help.github.com/articles/creating-a-new-repository/). 
 Add your GitHub-remote to your project [like this](https://help.github.com/articles/adding-a-remote/).
 
-If your SSH key is connected to GitHub, you can add the remote url in the form `
-git@github.com:USERNAME/REPOSITORY.git` when setting your remote.
+If your SSH key is connected to GitHub, you can use `
+git@github.com:USERNAME/REPOSITORY.git` instead of the HTTPS URL when setting your remote. Then you will use your SSH-key passphrase to use GitHub from the command line.
 
 # 6. [add-to-commit]
 Information is added to Git in commits. A commit as a sort of package of changes. One can think of it as a new step towards a finished project. For example in programming, adding a new functionality is natural to wrap up in a single commit.
