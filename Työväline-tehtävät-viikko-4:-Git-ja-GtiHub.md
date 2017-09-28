@@ -80,7 +80,7 @@ Lisää tekstiä GitHubin kautta `lapio_vko4.txt`. Muuta samaa tiedostoa myös o
 
 Kokeile pullata. Se ei toimi, koska koneellasi on muutoksia samaan tiedostoon, kuin GitHubissa, eikä muutoksia ole commitoitu. Tällaisessa tilanteessa voit laittaa lokaalit muutokset syrjään stashiin. Aja siis `git stash`. Avaa `lapio_vko4.txt`, mutta älä muuta mitään. Näkyykö lempitehtäväsi? Aja myös `git status`, ollaanko mitään tiedostoja laittamassa committiin? Kaikki commitoimattomat muutokset ovat nyt piilossa stashissa, ja voit pullata. Saat muutokset takaisin käskyllä `git stash pop`. Käy vielä tarkistamassa, että lempitehtäväsi lukee jälleen `lapio_vko4.txt`.
 
-Jos terminaaliin tulostuu CONFLICT, korjaa saat apua tehtävästä 12.
+Jos terminaaliin tulostuu CONFLICT, saat apua tehtävästä 12.
 
 **HUOM!** Tiedostojen, joita git ei vielä seuraa (`untracked`) piilottamiseksi `stash` on ajettava vivun `-u` kanssa.
 
