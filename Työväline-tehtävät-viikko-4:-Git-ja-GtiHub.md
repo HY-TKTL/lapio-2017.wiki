@@ -74,9 +74,11 @@ Hae  muutokset GitHubista omalle koneellesi komennolla `git pull`.
 # 10. [stash]
 Kokeillaan seuraavaksi mitä käy, jos GitHubissa on jotain tietoa, mitä omalla koneellasi ei ole, ja omalla koneellasi jotain, mitä GitHubissa ei.
 
-Lisää tekstiä GitHubin kautta `lapio_vko4.txt`. Muuta samaa tiedostoa myös omalla koneellasi, kerro tällä kertaa, mikä oli lempitehtäväsi. Älä kuitenkaan tee committia tai muuta samoja rivejä.
+Lisää tekstiä GitHubin kautta `lapio_vko4.txt`. Muuta samaa tiedostoa myös omalla koneellasi, kerro tällä kertaa, mikä oli lempitehtäväsi. **Älä kuitenkaan tee committia tai muuta samoja rivejä.**
 
 Kokeile pullata. Se ei toimi, koska koneellasi on muutoksia samaan tiedostoon, kuin GitHubissa, eikä muutoksia ole commitoitu. Tällaisessa tilanteessa voit laittaa lokaalit muutokset syrjään stashiin. Aja siis `git stash`. Avaa `lapio_vko4.txt`, mutta älä muuta mitään. Näkyykö lempitehtäväsi? Aja myös `git status`, ollaanko mitään tiedostoja laittamassa committiin? Kaikki commitoimattomat muutokset ovat nyt piilossa stashissa, ja voit pullata. Saat muutokset takaisin käskyllä `git stash pop`. Käy vielä tarkistamassa, että lempitehtäväsi lukee jälleen `lapio_vko4.txt`.
+
+Jos terminaaliin tulostuu CONFLICT, korjaa saat apua tehtävästä 12.
 
 **HUOM!** Tiedostojen, joita git ei vielä seuraa (`untracked`) piilottamiseksi `stash` on ajettava vivun `-u` kanssa.
 
