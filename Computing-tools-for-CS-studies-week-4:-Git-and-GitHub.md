@@ -46,7 +46,7 @@ Next, add at least 3 rows of text to your `lapio_week4.txt`. With the command `g
 If you've added something to Git by accident, how do you get it out of a commit? Hint: `git status` helps.
 
 # 7. [git-commit]
-In the last exercise we chose what to add to the next commit. Next we'll wrap up the commit to a neat bundle. Every commit has a header, which describes shortly what was done after the last commit. Create a commit with `git commit -m "[header]"`and describe clearly(in under 50 char) what you did since the last commit. By leaving out the `-m`, a text editor will open and you'll be able to write a longer message under the header.
+In the last exercise we chose what to add to the next commit. Next we'll wrap up the commit to a neat bundle. Every commit has a header, which describes shortly what was done after the last commit. Create a commit with `git commit -m "this is my header" and describe clearly (in under 50 char) what you did since the last commit. By leaving out the `-m`, a text editor will open and you'll be able to write a longer message under the header.
 
 # 8. [git-push]
 Once your commit is created, you can publish it by pushing it to GitHub.
