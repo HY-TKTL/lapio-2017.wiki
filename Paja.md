@@ -24,7 +24,7 @@ Kolmannen viikon paja-ajat:
 
 Viimeisen viikon paja-ajat:
 
-|Maanantai 24.9 |Tiistai 25.9 |Keskiviikko 26.9 |Torstai 27.9 |Perjantai 28.9|
+|Maanantai 25.9 |Tiistai 26.9 |Keskiviikko 27.9 |Torstai 28.9 |Perjantai 29.9|
 |:--------|:------|:----------|:------|:--------|
 | 12-14 | 12-14 | 12-14 | 14-16 | 12-18 |
 
